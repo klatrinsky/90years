@@ -1,0 +1,475 @@
+{
+  "subject": {
+    "name": "Дашкевич Вениамин Михайлович",
+    "birthDate": "1936-12-31",
+    "father": "Михаил Алексеевич",
+    "mother": "Евдокия Матвеевна"
+  },
+  "series": [
+    {
+      "id": "early",
+      "title": "Раннее детство и родители",
+      "years": [
+        1937,
+        1938
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": true
+    },
+    {
+      "id": "childhood",
+      "title": "Детство",
+      "years": [
+        1944,
+        1944
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": true
+    },
+    {
+      "id": "pskov",
+      "title": "1949-1954, Псков",
+      "years": [
+        1949,
+        1954
+      ],
+      "approximate": false,
+      "location": "Псков",
+      "provisional": false
+    },
+    {
+      "id": "cadet",
+      "title": "Курсант Гомельского Радиотехнического училища войск ВНОС ПВО СССР",
+      "years": [
+        1954,
+        1957
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": false
+    },
+    {
+      "id": "first-service",
+      "title": "начало службы",
+      "years": [
+        1957,
+        1960
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": false
+    },
+    {
+      "id": "kvirtu",
+      "title": "КВИРТУ, 1960 - 1965, Киев",
+      "years": [
+        1960,
+        1965
+      ],
+      "approximate": false,
+      "location": "Киев",
+      "provisional": false
+    },
+    {
+      "id": "hunt",
+      "title": "На охоту с лесником, 1961 год, п. Ямм, Гдовский район, Псковской области",
+      "years": [
+        1961,
+        1961
+      ],
+      "approximate": false,
+      "location": "п. Ямм, Гдовский район, Псковская область",
+      "provisional": false
+    },
+    {
+      "id": "wedding",
+      "title": "Жених и невеста, 1962 г., Псков",
+      "years": [
+        1962,
+        1962
+      ],
+      "approximate": false,
+      "location": "Псков",
+      "provisional": false
+    },
+    {
+      "id": "daughter",
+      "title": "Родилась дочь, 1963 г., Киев",
+      "years": [
+        1963,
+        1963
+      ],
+      "approximate": false,
+      "location": "Киев",
+      "provisional": false
+    },
+    {
+      "id": "service",
+      "title": "моя служба: Красноводск, Туркмения - Армавир, Краснодарский край, 1966-1988",
+      "years": [
+        1966,
+        1988
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": false
+    },
+    {
+      "id": "dissertation",
+      "title": "Работа над диссертацией, 1972 г.",
+      "years": [
+        1972,
+        1972
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": false
+    },
+    {
+      "id": "grandson",
+      "title": "С внуком, 1988 г.",
+      "years": [
+        1988,
+        1988
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": false
+    },
+    {
+      "id": "later",
+      "title": "Жизнь продолжается",
+      "years": [
+        2003,
+        2003
+      ],
+      "approximate": true,
+      "location": null,
+      "provisional": false
+    }
+  ],
+  "photos": [
+    {
+      "id": "1937.1",
+      "series": "early",
+      "caption": null,
+      "inscription": null,
+      "filename": "1937.1.webp"
+    },
+    {
+      "id": "1937.2",
+      "series": "early",
+      "caption": "Михаил Алексеевич, отец",
+      "inscription": null,
+      "people": [
+        "Михаил Алексеевич"
+      ],
+      "filename": "1937.2.webp"
+    },
+    {
+      "id": "1937.3",
+      "series": "early",
+      "caption": "Евдокия Матвеевна, мать",
+      "inscription": null,
+      "people": [
+        "Евдокия Матвеевна"
+      ],
+      "filename": "1937.3.webp"
+    },
+    {
+      "id": "1938.1var2",
+      "series": "early",
+      "caption": null,
+      "inscription": null,
+      "filename": "1938.1var2.webp"
+    },
+    {
+      "id": "1938.1",
+      "series": "early",
+      "caption": null,
+      "inscription": null,
+      "alternativeOf": "1938.1var2",
+      "publish": false,
+      "filename": "1938.1.webp"
+    },
+    {
+      "id": "1944.1",
+      "series": "childhood",
+      "caption": null,
+      "inscription": "Дорогому папочке от Вени, 10 декабря 1944 г.",
+      "inscriptionDate": "1944-12-10"
+    },
+    {
+      "id": "1949-1954.1",
+      "series": "pskov",
+      "caption": null,
+      "inscription": "Я и Дозор",
+      "notes": "Собаку звали Дозор"
+    },
+    {
+      "id": "1949-1954.2",
+      "series": "pskov",
+      "caption": null,
+      "inscription": "Семья"
+    },
+    {
+      "id": "1949-1954.3",
+      "series": "pskov",
+      "caption": null,
+      "inscription": "Я с Читой"
+    },
+    {
+      "id": "1949-1954.4",
+      "series": "pskov",
+      "caption": null,
+      "inscription": "С Мамой"
+    },
+    {
+      "id": "1949-1954.5",
+      "series": "pskov",
+      "caption": null,
+      "inscription": "Мой класс"
+    },
+    {
+      "id": "1954-1957.1",
+      "series": "cadet",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1954-1957.2",
+      "series": "cadet",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1954-1957.3",
+      "series": "cadet",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1957-1960.1",
+      "series": "first-service",
+      "caption": null,
+      "inscription": "мой боевой расчет. Специалисты 1 класса за 1-й год службы"
+    },
+    {
+      "id": "1957-1960.2",
+      "series": "first-service",
+      "caption": null,
+      "inscription": "я и брат"
+    },
+    {
+      "id": "1957-1960.3.var2",
+      "series": "first-service",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1957-1960.4",
+      "series": "first-service",
+      "caption": null,
+      "inscription": "я и сослуживцы"
+    },
+    {
+      "id": "1960-1965.1",
+      "series": "kvirtu",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1960-1965.2",
+      "series": "kvirtu",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1960-1965.3",
+      "series": "kvirtu",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1960-1965.4",
+      "series": "kvirtu",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1960-1965.5",
+      "series": "kvirtu",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1960-1965.6",
+      "series": "kvirtu",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1961.1",
+      "series": "hunt",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1961.2",
+      "series": "hunt",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1962.1",
+      "series": "wedding",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1962.2",
+      "series": "wedding",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1962.3",
+      "series": "wedding",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1962.4",
+      "series": "wedding",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1963.1",
+      "series": "daughter",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1963.2",
+      "series": "daughter",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1966-1988.1",
+      "series": "service",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1966-1988.2",
+      "series": "service",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1966-1988.3",
+      "series": "service",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1966-1988.4",
+      "series": "service",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1972.1",
+      "series": "dissertation",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1972.2",
+      "series": "dissertation",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1972.3",
+      "series": "dissertation",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "1988.1",
+      "series": "grandson",
+      "caption": null,
+      "inscription": null,
+      "notes": "Внук — Егор"
+    },
+    {
+      "id": "1988.2",
+      "series": "grandson",
+      "caption": null,
+      "inscription": null,
+      "notes": "Внук — Егор"
+    },
+    {
+      "id": "1988.3",
+      "series": "grandson",
+      "caption": null,
+      "inscription": null,
+      "notes": "Внук — Егор"
+    },
+    {
+      "id": "1988.4",
+      "series": "grandson",
+      "caption": null,
+      "inscription": null,
+      "notes": "Внук — Егор"
+    },
+    {
+      "id": "1988.5",
+      "series": "grandson",
+      "caption": null,
+      "inscription": null,
+      "notes": "Внук — Егор"
+    },
+    {
+      "id": "N16.1",
+      "series": "later",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "N16.2",
+      "series": "later",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "N16.3",
+      "series": "later",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "N16.4",
+      "series": "later",
+      "caption": null,
+      "inscription": null
+    },
+    {
+      "id": "N16.5",
+      "series": "later",
+      "caption": null,
+      "inscription": null
+    }
+  ],
+  "notes": [
+    "1954-1957.1 указан дважды в исходном сообщении, учтён один раз.",
+    "1938.1 и 1938.1var2 — варианты одного снимка; выбор версии предварительный.",
+    "Имена файлов без расширения для ещё не полученных фотографий.",
+    "Даты серий не означают точные даты съёмки отдельных фотографий."
+  ]
+}
