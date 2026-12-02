@@ -8,6 +8,8 @@
   <title>90 лет истории</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./css/main.css">
+  <script src="./js/photo-viewer.js" defer></script>
+  <script src="./js/gallery.js" defer></script>
   <script src="./js/main.js" defer></script>
 </head>
 <body>
@@ -29,6 +31,7 @@
     <section id="home" class="section hero" aria-labelledby="home-title" tabindex="-1">
       <div class="hero-copy">
         <h1 id="home-title">90 лет истории</h1>
+        <div id="home-subject"></div>
         <div id="home-content"></div>
       </div>
       <div id="portrait-content" class="hero-portrait"></div>
@@ -53,5 +56,31 @@
   <footer class="site-footer">
     <a href="#home">К началу альбома</a>
   </footer>
+  <dialog id="photo-viewer" class="photo-viewer" aria-label="Просмотр фотографии">
+    <div class="viewer-layout">
+      <div class="viewer-header">
+        <p id="viewer-counter" aria-live="polite"></p>
+        <button type="button" id="viewer-close" autofocus>Закрыть</button>
+      </div>
+      <div id="viewer-stage" class="viewer-stage" aria-busy="false">
+        <img id="viewer-image" alt="" draggable="false" hidden>
+        <p id="viewer-message" role="status" hidden></p>
+      </div>
+      <div id="viewer-details" class="viewer-details" tabindex="0" aria-label="Сведения о фотографии">
+        <p id="viewer-date"></p>
+        <p id="viewer-caption"></p>
+        <div id="viewer-inscription" class="viewer-inscription" hidden>
+          <p>Надпись на обороте</p>
+          <blockquote><p id="viewer-quote"></p></blockquote>
+        </div>
+      </div>
+      <div class="viewer-controls">
+        <button type="button" id="viewer-prev">← Назад</button>
+        <button type="button" id="viewer-smaller" aria-label="Уменьшить фотографию">−</button>
+        <button type="button" id="viewer-larger" aria-label="Увеличить фотографию">+</button>
+        <button type="button" id="viewer-next">Далее →</button>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>

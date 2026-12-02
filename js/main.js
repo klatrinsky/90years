@@ -5,7 +5,7 @@ function element(tag, { text, className } = {}) {
   return node;
 }
 
-function photoFrame(photo, { eager = false, inGallery = false } = {}) {
+function photoFrame(photo, { eager = false } = {}) {
   const frame = element("figure", { className: "photo" });
 
   if (photo.src) {
@@ -19,13 +19,7 @@ function photoFrame(photo, { eager = false, inGallery = false } = {}) {
       image.height = photo.height;
     }
 
-    if (inGallery) {
-      const area = element("div", { className: "photo-area" });
-      area.append(image);
-      frame.append(area);
-    } else {
-      frame.append(image);
-    }
+    frame.append(image);
   } else {
     frame.append(element("div", {
       className: "photo-area placeholder",
@@ -45,8 +39,6 @@ function renderAlbum({ home, greeting }, homeContent, greetingContent) {
   const familyPhoto = photoFrame(greeting.photo);
 
   homeContent.replaceChildren(
-    element("p", { className: "person-name", text: home.name }),
-    element("p", { className: "birth-date", text: home.birthDate }),
     element("p", { className: "prose", text: home.intro }),
   );
   document.querySelector("#portrait-content").replaceChildren(portrait);
@@ -80,29 +72,6 @@ function renderBiography(chapters, target) {
   target.replaceChildren(timeline);
 }
 
-function renderGallery(groups, target) {
-  if (groups.length === 0) {
-    target.textContent = "Фотографии появятся здесь.";
-    return;
-  }
-
-  const album = document.createDocumentFragment();
-  for (const group of groups) {
-    const period = element("div", { className: "gallery-group" });
-    if (group.title) {
-      period.append(element("h3", { text: group.title }));
-    }
-
-    const grid = element("div", { className: "gallery-grid" });
-    for (const photo of group.photos) {
-      grid.append(photoFrame(photo, { inGallery: true }));
-    }
-    period.append(grid);
-    album.append(period);
-  }
-  target.replaceChildren(album);
-}
-
 async function loadContent(path, render, ...selectors) {
   const targets = selectors.map((selector) => document.querySelector(selector));
   try {
@@ -134,7 +103,7 @@ const initialHash = location.hash;
 Promise.all([
   loadContent("./content/album.json", renderAlbum, "#home-content", "#greeting-content"),
   loadContent("./content/biography.json", renderBiography, "#biography-content"),
-  loadContent("./content/gallery.json", renderGallery, "#gallery-content"),
+  loadContent("./content/photos.json", renderPhotoCatalog, "#gallery-content", "#home-subject"),
 ]).then(() => {
   // При прямом переходе материалы могут сдвинуть заголовок после открытия страницы.
   if (initialHash && location.hash === initialHash) {

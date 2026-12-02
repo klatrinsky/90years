@@ -1,0 +1,770 @@
+{
+  "subject": {
+    "name": "Дашкевич Вениамин Михайлович",
+    "birthDate": "1936-12-31",
+    "father": "Михаил Алексеевич",
+    "mother": "Евдокия Матвеевна"
+  },
+  "series": [
+    {
+      "id": "early",
+      "title": "Раннее детство и родители",
+      "years": [
+        1937,
+        1938
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": true
+    },
+    {
+      "id": "childhood",
+      "title": "Детство",
+      "years": [
+        1944,
+        1944
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": true
+    },
+    {
+      "id": "pskov",
+      "title": "1949-1954, Псков",
+      "years": [
+        1949,
+        1954
+      ],
+      "approximate": false,
+      "location": "Псков",
+      "provisional": false
+    },
+    {
+      "id": "cadet",
+      "title": "Курсант Гомельского Радиотехнического училища войск ВНОС ПВО СССР",
+      "years": [
+        1954,
+        1957
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": false
+    },
+    {
+      "id": "first-service",
+      "title": "начало службы",
+      "years": [
+        1957,
+        1960
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": false
+    },
+    {
+      "id": "kvirtu",
+      "title": "КВИРТУ, 1960 - 1965, Киев",
+      "years": [
+        1960,
+        1965
+      ],
+      "approximate": false,
+      "location": "Киев",
+      "provisional": false
+    },
+    {
+      "id": "hunt",
+      "title": "На охоту с лесником, 1961 год, п. Ямм, Гдовский район, Псковской области",
+      "years": [
+        1961,
+        1961
+      ],
+      "approximate": false,
+      "location": "п. Ямм, Гдовский район, Псковская область",
+      "provisional": false
+    },
+    {
+      "id": "wedding",
+      "title": "Жених и невеста, 1962 г., Псков",
+      "years": [
+        1962,
+        1962
+      ],
+      "approximate": false,
+      "location": "Псков",
+      "provisional": false
+    },
+    {
+      "id": "daughter",
+      "title": "Родилась дочь, 1963 г., Киев",
+      "years": [
+        1963,
+        1963
+      ],
+      "approximate": false,
+      "location": "Киев",
+      "provisional": false
+    },
+    {
+      "id": "service",
+      "title": "моя служба: Красноводск, Туркмения - Армавир, Краснодарский край, 1966-1988",
+      "years": [
+        1966,
+        1988
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": false
+    },
+    {
+      "id": "dissertation",
+      "title": "Работа над диссертацией, 1972 г.",
+      "years": [
+        1972,
+        1972
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": false
+    },
+    {
+      "id": "grandson",
+      "title": "С внуком, 1988 г.",
+      "years": [
+        1988,
+        1988
+      ],
+      "approximate": false,
+      "location": null,
+      "provisional": false,
+      "people": [
+        "Егор"
+      ],
+      "notes": "Внук — Егор"
+    },
+    {
+      "id": "later",
+      "title": "Жизнь продолжается",
+      "years": [
+        2003,
+        2003
+      ],
+      "approximate": true,
+      "location": null,
+      "provisional": false
+    }
+  ],
+  "photos": [
+    {
+      "id": "1937.1",
+      "filename": "1937.1.png",
+      "original": "./photos/originals/1937.1.png",
+      "full": "./photos/full/1937.1.webp",
+      "thumbnail": "./photos/thumbnails/1937.1.webp",
+      "width": 1137,
+      "height": 1383,
+      "series": "early",
+      "years": [
+        1937,
+        1937
+      ],
+      "title": "Карапуз"
+    },
+    {
+      "id": "1937.2",
+      "filename": "1937.2.png",
+      "original": "./photos/originals/1937.2.png",
+      "full": "./photos/full/1937.2.webp",
+      "thumbnail": "./photos/thumbnails/1937.2.webp",
+      "width": 1086,
+      "height": 1448,
+      "series": "early",
+      "years": [
+        1937,
+        1937
+      ],
+      "caption": "Михаил Алексеевич, отец",
+      "people": [
+        "Михаил Алексеевич"
+      ]
+    },
+    {
+      "id": "1937.3",
+      "filename": "1937.3.png",
+      "original": "./photos/originals/1937.3.png",
+      "full": "./photos/full/1937.3.webp",
+      "thumbnail": "./photos/thumbnails/1937.3.webp",
+      "width": 1005,
+      "height": 1565,
+      "series": "early",
+      "years": [
+        1937,
+        1937
+      ],
+      "caption": "Евдокия Матвеевна, мать",
+      "people": [
+        "Евдокия Матвеевна"
+      ]
+    },
+    {
+      "id": "1938.1",
+      "filename": "1938.1.png",
+      "original": "./photos/originals/1938.1.png",
+      "full": "./photos/full/1938.1.webp",
+      "thumbnail": "./photos/thumbnails/1938.1.webp",
+      "width": 1457,
+      "height": 1080,
+      "series": "early",
+      "years": [
+        1938,
+        1938
+      ],
+      "alternativeOf": "1938.1var2"
+    },
+    {
+      "id": "1938.1var2",
+      "filename": "1938.1var2.png",
+      "original": "./photos/originals/1938.1var2.png",
+      "full": "./photos/full/1938.1var2.webp",
+      "thumbnail": "./photos/thumbnails/1938.1var2.webp",
+      "width": 1456,
+      "height": 1080,
+      "series": "early",
+      "years": [
+        1938,
+        1938
+      ]
+    },
+    {
+      "id": "1944.1",
+      "filename": "1944.1.png",
+      "original": "./photos/originals/1944.1.png",
+      "full": "./photos/full/1944.1.webp",
+      "thumbnail": "./photos/thumbnails/1944.1.webp",
+      "width": 1542,
+      "height": 1020,
+      "series": "childhood",
+      "inscription": "Дорогому папочке от Вени, 10 декабря 1944 г.",
+      "inscriptionDate": "1944-12-10"
+    },
+    {
+      "id": "1946-1949.1",
+      "filename": "1946-1949.1.png",
+      "original": "./photos/originals/1946-1949.1.png",
+      "full": "./photos/full/1946-1949.1.webp",
+      "thumbnail": "./photos/thumbnails/1946-1949.1.webp",
+      "width": 1498,
+      "height": 1050,
+      "series": null,
+      "years": [
+        1946,
+        1949
+      ],
+      "approximate": true,
+      "seriesUnconfirmed": true
+    },
+    {
+      "id": "1946-1949.2",
+      "filename": "1946-1949.2.png",
+      "original": "./photos/originals/1946-1949.2.png",
+      "full": "./photos/full/1946-1949.2.webp",
+      "thumbnail": "./photos/thumbnails/1946-1949.2.webp",
+      "width": 1474,
+      "height": 1067,
+      "series": null,
+      "years": [
+        1946,
+        1949
+      ],
+      "approximate": true,
+      "seriesUnconfirmed": true
+    },
+    {
+      "id": "1946.1",
+      "filename": "1946.1.png",
+      "original": "./photos/originals/1946.1.png",
+      "full": "./photos/full/1946.1.webp",
+      "thumbnail": "./photos/thumbnails/1946.1.webp",
+      "width": 1540,
+      "height": 1021,
+      "series": null,
+      "years": [
+        1946,
+        1946
+      ],
+      "approximate": true,
+      "seriesUnconfirmed": true
+    },
+    {
+      "id": "1949-1954.1",
+      "filename": "1949-1954.1.png",
+      "original": "./photos/originals/1949-1954.1.png",
+      "full": "./photos/full/1949-1954.1.webp",
+      "thumbnail": "./photos/thumbnails/1949-1954.1.webp",
+      "width": 977,
+      "height": 1610,
+      "series": "pskov",
+      "inscription": "Я и Дозор",
+      "notes": "Собаку звали Дозор"
+    },
+    {
+      "id": "1949-1954.2",
+      "filename": "1949-1954.2.png",
+      "original": "./photos/originals/1949-1954.2.png",
+      "full": "./photos/full/1949-1954.2.webp",
+      "thumbnail": "./photos/thumbnails/1949-1954.2.webp",
+      "width": 1470,
+      "height": 1070,
+      "series": "pskov",
+      "inscription": "Семья"
+    },
+    {
+      "id": "1949-1954.3",
+      "filename": "1949-1954.3.png",
+      "original": "./photos/originals/1949-1954.3.png",
+      "full": "./photos/full/1949-1954.3.webp",
+      "thumbnail": "./photos/thumbnails/1949-1954.3.webp",
+      "width": 1461,
+      "height": 1077,
+      "series": "pskov",
+      "inscription": "Я с Читой"
+    },
+    {
+      "id": "1949-1954.4",
+      "filename": "1949-1954.4.png",
+      "original": "./photos/originals/1949-1954.4.png",
+      "full": "./photos/full/1949-1954.4.webp",
+      "thumbnail": "./photos/thumbnails/1949-1954.4.webp",
+      "width": 1483,
+      "height": 1061,
+      "series": "pskov",
+      "inscription": "С Мамой"
+    },
+    {
+      "id": "1949-1954.5",
+      "filename": "1949-1954.5.png",
+      "original": "./photos/originals/1949-1954.5.png",
+      "full": "./photos/full/1949-1954.5.webp",
+      "thumbnail": "./photos/thumbnails/1949-1954.5.webp",
+      "width": 999,
+      "height": 1575,
+      "series": "pskov",
+      "inscription": "Мой класс"
+    },
+    {
+      "id": "1954-1957.1",
+      "filename": "1954-1957.1.png",
+      "original": "./photos/originals/1954-1957.1.png",
+      "full": "./photos/full/1954-1957.1.webp",
+      "thumbnail": "./photos/thumbnails/1954-1957.1.webp",
+      "width": 1483,
+      "height": 1061,
+      "series": "cadet"
+    },
+    {
+      "id": "1954-1957.2",
+      "filename": "1954-1957.2.png",
+      "original": "./photos/originals/1954-1957.2.png",
+      "full": "./photos/full/1954-1957.2.webp",
+      "thumbnail": "./photos/thumbnails/1954-1957.2.webp",
+      "width": 1048,
+      "height": 1501,
+      "series": "cadet"
+    },
+    {
+      "id": "1954-1957.3",
+      "filename": "1954-1957.3.png",
+      "original": "./photos/originals/1954-1957.3.png",
+      "full": "./photos/full/1954-1957.3.webp",
+      "thumbnail": "./photos/thumbnails/1954-1957.3.webp",
+      "width": 1474,
+      "height": 1067,
+      "series": "cadet"
+    },
+    {
+      "id": "1954-1957.4",
+      "filename": "1954-1957.4.png",
+      "original": "./photos/originals/1954-1957.4.png",
+      "full": "./photos/full/1954-1957.4.webp",
+      "thumbnail": "./photos/thumbnails/1954-1957.4.webp",
+      "width": 1441,
+      "height": 1091,
+      "series": null,
+      "years": [
+        1954,
+        1957
+      ],
+      "approximate": true,
+      "seriesUnconfirmed": true
+    },
+    {
+      "id": "1957-1960.1",
+      "filename": "1957-1960.1.png",
+      "original": "./photos/originals/1957-1960.1.png",
+      "full": "./photos/full/1957-1960.1.webp",
+      "thumbnail": "./photos/thumbnails/1957-1960.1.webp",
+      "width": 1561,
+      "height": 1008,
+      "series": "first-service",
+      "inscription": "мой боевой расчет. Специалисты 1 класса за 1-й год службы"
+    },
+    {
+      "id": "1957-1960.2",
+      "filename": "1957-1960.2.png",
+      "original": "./photos/originals/1957-1960.2.png",
+      "full": "./photos/full/1957-1960.2.webp",
+      "thumbnail": "./photos/thumbnails/1957-1960.2.webp",
+      "width": 1573,
+      "height": 1000,
+      "series": "first-service",
+      "inscription": "я и брат"
+    },
+    {
+      "id": "1957-1960.3",
+      "filename": "1957-1960.3.png",
+      "original": "./photos/originals/1957-1960.3.png",
+      "full": "./photos/full/1957-1960.3.webp",
+      "thumbnail": "./photos/thumbnails/1957-1960.3.webp",
+      "width": 1514,
+      "height": 1039,
+      "series": "first-service",
+      "alternativeOf": "1957-1960.3.var2"
+    },
+    {
+      "id": "1957-1960.3.var2",
+      "filename": "1957-1960.3.var2.png",
+      "original": "./photos/originals/1957-1960.3.var2.png",
+      "full": "./photos/full/1957-1960.3.var2.webp",
+      "thumbnail": "./photos/thumbnails/1957-1960.3.var2.webp",
+      "width": 1514,
+      "height": 1039,
+      "series": "first-service"
+    },
+    {
+      "id": "1957-1960.4",
+      "filename": "1957-1960.4.png",
+      "original": "./photos/originals/1957-1960.4.png",
+      "full": "./photos/full/1957-1960.4.webp",
+      "thumbnail": "./photos/thumbnails/1957-1960.4.webp",
+      "width": 1485,
+      "height": 1059,
+      "series": "first-service",
+      "inscription": "я и сослуживцы"
+    },
+    {
+      "id": "1960-1965.1",
+      "filename": "1960-1965.1.png",
+      "original": "./photos/originals/1960-1965.1.png",
+      "full": "./photos/full/1960-1965.1.webp",
+      "thumbnail": "./photos/thumbnails/1960-1965.1.webp",
+      "width": 1493,
+      "height": 1054,
+      "series": "kvirtu"
+    },
+    {
+      "id": "1960-1965.2",
+      "filename": "1960-1965.2.png",
+      "original": "./photos/originals/1960-1965.2.png",
+      "full": "./photos/full/1960-1965.2.webp",
+      "thumbnail": "./photos/thumbnails/1960-1965.2.webp",
+      "width": 1068,
+      "height": 1472,
+      "series": "kvirtu"
+    },
+    {
+      "id": "1960-1965.3",
+      "filename": "1960-1965.3.png",
+      "original": "./photos/originals/1960-1965.3.png",
+      "full": "./photos/full/1960-1965.3.webp",
+      "thumbnail": "./photos/thumbnails/1960-1965.3.webp",
+      "width": 1562,
+      "height": 1007,
+      "series": "kvirtu"
+    },
+    {
+      "id": "1960-1965.4",
+      "filename": "1960-1965.4.png",
+      "original": "./photos/originals/1960-1965.4.png",
+      "full": "./photos/full/1960-1965.4.webp",
+      "thumbnail": "./photos/thumbnails/1960-1965.4.webp",
+      "width": 1532,
+      "height": 1027,
+      "series": "kvirtu"
+    },
+    {
+      "id": "1960-1965.5",
+      "filename": "1960-1965.5.png",
+      "original": "./photos/originals/1960-1965.5.png",
+      "full": "./photos/full/1960-1965.5.webp",
+      "thumbnail": "./photos/thumbnails/1960-1965.5.webp",
+      "width": 1515,
+      "height": 1038,
+      "series": "kvirtu"
+    },
+    {
+      "id": "1960-1965.6",
+      "filename": "1960-1965.6.png",
+      "original": "./photos/originals/1960-1965.6.png",
+      "full": "./photos/full/1960-1965.6.webp",
+      "thumbnail": "./photos/thumbnails/1960-1965.6.webp",
+      "width": 1421,
+      "height": 1107,
+      "series": "kvirtu"
+    },
+    {
+      "id": "1961.1",
+      "filename": "1961.1.png",
+      "original": "./photos/originals/1961.1.png",
+      "full": "./photos/full/1961.1.webp",
+      "thumbnail": "./photos/thumbnails/1961.1.webp",
+      "width": 1053,
+      "height": 1493,
+      "series": "hunt"
+    },
+    {
+      "id": "1961.2",
+      "filename": "1961.2.png",
+      "original": "./photos/originals/1961.2.png",
+      "full": "./photos/full/1961.2.webp",
+      "thumbnail": "./photos/thumbnails/1961.2.webp",
+      "width": 1484,
+      "height": 1060,
+      "series": "hunt"
+    },
+    {
+      "id": "1962.1",
+      "filename": "1962.1.png",
+      "original": "./photos/originals/1962.1.png",
+      "full": "./photos/full/1962.1.webp",
+      "thumbnail": "./photos/thumbnails/1962.1.webp",
+      "width": 1488,
+      "height": 1057,
+      "series": "wedding"
+    },
+    {
+      "id": "1962.2",
+      "filename": "1962.2.png",
+      "original": "./photos/originals/1962.2.png",
+      "full": "./photos/full/1962.2.webp",
+      "thumbnail": "./photos/thumbnails/1962.2.webp",
+      "width": 1505,
+      "height": 1045,
+      "series": "wedding"
+    },
+    {
+      "id": "1962.3",
+      "filename": "1962.3.png",
+      "original": "./photos/originals/1962.3.png",
+      "full": "./photos/full/1962.3.webp",
+      "thumbnail": "./photos/thumbnails/1962.3.webp",
+      "width": 1019,
+      "height": 1543,
+      "series": "wedding"
+    },
+    {
+      "id": "1962.4",
+      "filename": "1962.4.png",
+      "original": "./photos/originals/1962.4.png",
+      "full": "./photos/full/1962.4.webp",
+      "thumbnail": "./photos/thumbnails/1962.4.webp",
+      "width": 1037,
+      "height": 1516,
+      "series": "wedding"
+    },
+    {
+      "id": "1963.1",
+      "filename": "1963.1.png",
+      "original": "./photos/originals/1963.1.png",
+      "full": "./photos/full/1963.1.webp",
+      "thumbnail": "./photos/thumbnails/1963.1.webp",
+      "width": 1613,
+      "height": 975,
+      "series": "daughter"
+    },
+    {
+      "id": "1963.2",
+      "filename": "1963.2.png",
+      "original": "./photos/originals/1963.2.png",
+      "full": "./photos/full/1963.2.webp",
+      "thumbnail": "./photos/thumbnails/1963.2.webp",
+      "width": 2048,
+      "height": 1756,
+      "series": "daughter"
+    },
+    {
+      "id": "1966-1988.1",
+      "filename": "1966-1988.1.png",
+      "original": "./photos/originals/1966-1988.1.png",
+      "full": "./photos/full/1966-1988.1.webp",
+      "thumbnail": "./photos/thumbnails/1966-1988.1.webp",
+      "width": 1122,
+      "height": 1402,
+      "series": "service"
+    },
+    {
+      "id": "1966-1988.2",
+      "filename": "1966-1988.2.png",
+      "original": "./photos/originals/1966-1988.2.png",
+      "full": "./photos/full/1966-1988.2.webp",
+      "thumbnail": "./photos/thumbnails/1966-1988.2.webp",
+      "width": 1122,
+      "height": 1402,
+      "series": "service"
+    },
+    {
+      "id": "1966-1988.3",
+      "filename": "1966-1988.3.png",
+      "original": "./photos/originals/1966-1988.3.png",
+      "full": "./photos/full/1966-1988.3.webp",
+      "thumbnail": "./photos/thumbnails/1966-1988.3.webp",
+      "width": 1122,
+      "height": 1402,
+      "series": "service"
+    },
+    {
+      "id": "1966-1988.4",
+      "filename": "1966-1988.4.png",
+      "original": "./photos/originals/1966-1988.4.png",
+      "full": "./photos/full/1966-1988.4.webp",
+      "thumbnail": "./photos/thumbnails/1966-1988.4.webp",
+      "width": 1122,
+      "height": 1402,
+      "series": "service"
+    },
+    {
+      "id": "1972.1",
+      "filename": "1972.1.png",
+      "original": "./photos/originals/1972.1.png",
+      "full": "./photos/full/1972.1.webp",
+      "thumbnail": "./photos/thumbnails/1972.1.webp",
+      "width": 1448,
+      "height": 1086,
+      "series": "dissertation"
+    },
+    {
+      "id": "1972.2",
+      "filename": "1972.2.png",
+      "original": "./photos/originals/1972.2.png",
+      "full": "./photos/full/1972.2.webp",
+      "thumbnail": "./photos/thumbnails/1972.2.webp",
+      "width": 1086,
+      "height": 1448,
+      "series": "dissertation"
+    },
+    {
+      "id": "1972.3",
+      "filename": "1972.3.png",
+      "original": "./photos/originals/1972.3.png",
+      "full": "./photos/full/1972.3.webp",
+      "thumbnail": "./photos/thumbnails/1972.3.webp",
+      "width": 1086,
+      "height": 1448,
+      "series": "dissertation"
+    },
+    {
+      "id": "1988.1",
+      "filename": "1988.1.png",
+      "original": "./photos/originals/1988.1.png",
+      "full": "./photos/full/1988.1.webp",
+      "thumbnail": "./photos/thumbnails/1988.1.webp",
+      "width": 1448,
+      "height": 1086,
+      "series": "grandson"
+    },
+    {
+      "id": "1988.2",
+      "filename": "1988.2.png",
+      "original": "./photos/originals/1988.2.png",
+      "full": "./photos/full/1988.2.webp",
+      "thumbnail": "./photos/thumbnails/1988.2.webp",
+      "width": 1448,
+      "height": 1086,
+      "series": "grandson"
+    },
+    {
+      "id": "1988.3",
+      "filename": "1988.3.png",
+      "original": "./photos/originals/1988.3.png",
+      "full": "./photos/full/1988.3.webp",
+      "thumbnail": "./photos/thumbnails/1988.3.webp",
+      "width": 1448,
+      "height": 1086,
+      "series": "grandson"
+    },
+    {
+      "id": "1988.4",
+      "filename": "1988.4.png",
+      "original": "./photos/originals/1988.4.png",
+      "full": "./photos/full/1988.4.webp",
+      "thumbnail": "./photos/thumbnails/1988.4.webp",
+      "width": 1448,
+      "height": 1086,
+      "series": "grandson"
+    },
+    {
+      "id": "1988.5",
+      "filename": "1988.5.png",
+      "original": "./photos/originals/1988.5.png",
+      "full": "./photos/full/1988.5.webp",
+      "thumbnail": "./photos/thumbnails/1988.5.webp",
+      "width": 1448,
+      "height": 1086,
+      "series": "grandson"
+    },
+    {
+      "id": "N16.1",
+      "filename": "N16.1.jpg",
+      "original": "./photos/originals/N16.1.jpg",
+      "full": "./photos/full/N16.1.webp",
+      "thumbnail": "./photos/thumbnails/N16.1.webp",
+      "width": 2280,
+      "height": 3470,
+      "series": "later"
+    },
+    {
+      "id": "N16.2",
+      "filename": "N16.2.jpg",
+      "original": "./photos/originals/N16.2.jpg",
+      "full": "./photos/full/N16.2.webp",
+      "thumbnail": "./photos/thumbnails/N16.2.webp",
+      "width": 3488,
+      "height": 2320,
+      "series": "later"
+    },
+    {
+      "id": "N16.3",
+      "filename": "N16.3.jpg",
+      "original": "./photos/originals/N16.3.jpg",
+      "full": "./photos/full/N16.3.webp",
+      "thumbnail": "./photos/thumbnails/N16.3.webp",
+      "width": 2295,
+      "height": 3485,
+      "series": "later"
+    },
+    {
+      "id": "N16.4",
+      "filename": "N16.4.jpg",
+      "original": "./photos/originals/N16.4.jpg",
+      "full": "./photos/full/N16.4.webp",
+      "thumbnail": "./photos/thumbnails/N16.4.webp",
+      "width": 3369,
+      "height": 2366,
+      "series": "later"
+    },
+    {
+      "id": "N16.5",
+      "filename": "N16.5.jpg",
+      "original": "./photos/originals/N16.5.jpg",
+      "full": "./photos/full/N16.5.webp",
+      "thumbnail": "./photos/thumbnails/N16.5.webp",
+      "width": 2040,
+      "height": 2910,
+      "series": "later"
+    }
+  ],
+  "notes": [
+    "1954-1957.1 указан дважды в исходном сообщении, учтён один раз.",
+    "1938.1 и 1938.1var2, а также 1957-1960.3 и 1957-1960.3.var2 — две пары вариантов одного снимка. В альбоме используются версии var2.",
+    "Даты серий не означают точные даты съёмки отдельных фотографий."
+  ]
+}
