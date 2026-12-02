@@ -21,7 +21,7 @@ def load_catalog():
     if len(by_id) != len(photos) or len(series) != len(catalog["series"]):
         raise ValueError("Идентификаторы снимков и серий должны быть уникальными.")
     if {photo["filename"] for photo in photos} != {file.name for file in ORIGINALS.iterdir()}:
-        raise ValueError("Список исходных файлов в каталоге и на диске различается.")
+        raise ValueError("Список исходных файлов в каталоге не совпадает со списком файлов на диске.")
     for photo in photos:
         filename = Path(photo["filename"])
         if filename.name != str(filename) or filename.suffix.lower() not in {".png", ".jpg", ".jpeg"}:
