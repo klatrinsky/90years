@@ -4,18 +4,54 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Семейный фотоальбом к 90-летию дедушки.">
   <title>90 лет истории</title>
-  <link rel="stylesheet" href="./assets/css/main.css">
-  <script src="./assets/js/main.js" defer></script>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./css/main.css">
+  <script src="./js/main.js" defer></script>
 </head>
 <body>
-  <main>
-    <h1>90 лет истории</h1>
-    <p>Техническая страница семейного фотоальбома.</p>
-    <p id="content-status" role="status">Ожидание проверки загрузки данных.</p>
+  <a class="skip-link" href="#home">К содержанию</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Разделы альбома">
+      <a href="#home">Главная</a>
+      <a href="#biography">Биография</a>
+      <a href="#album">Фотоальбом</a>
+      <a href="#greeting">Поздравление</a>
+    </nav>
+  </header>
+
+  <main class="album">
     <noscript>
-      <p>Для проверки загрузки данных включите JavaScript.</p>
+      <p class="notice">Включите JavaScript, чтобы открыть семейные материалы.</p>
     </noscript>
+
+    <section id="home" class="section hero" aria-labelledby="home-title" tabindex="-1">
+      <div class="hero-copy">
+        <h1 id="home-title">90 лет истории</h1>
+        <div id="home-content"></div>
+      </div>
+      <div id="portrait-content" class="hero-portrait"></div>
+    </section>
+
+    <section class="section" aria-labelledby="biography">
+      <h2 id="biography" tabindex="-1">Биография</h2>
+      <div id="biography-content"></div>
+    </section>
+
+    <section class="section" aria-labelledby="album">
+      <h2 id="album" tabindex="-1">Фотоальбом</h2>
+      <div id="gallery-content"></div>
+    </section>
+
+    <section class="section greeting" aria-labelledby="greeting">
+      <h2 id="greeting" tabindex="-1">Поздравление</h2>
+      <div id="greeting-content"></div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <a href="#home">К началу альбома</a>
+  </footer>
 </body>
 </html>
