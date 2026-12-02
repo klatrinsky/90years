@@ -41,7 +41,7 @@ def main():
         target = destination / path
         target.parent.mkdir(parents=True, exist_ok=True)
         copy2(ROOT / path, target)
-    print(f"GitHub Pages: скопировано файлов: {len(files)}.")
+    print(f"Скопировано файлов для GitHub Pages — {len(files)}.")
 
 
 if __name__ == "__main__":
