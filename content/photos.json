@@ -760,11 +760,106 @@
       "width": 2040,
       "height": 2910,
       "series": "later"
+    },
+    {
+      "id": "2016",
+      "filename": "2016.jpg",
+      "original": "./photos/originals/2016.jpg",
+      "full": "./photos/full/2016.webp",
+      "thumbnail": "./photos/thumbnails/2016.webp",
+      "width": 1280,
+      "height": 853,
+      "series": null,
+      "seriesUnconfirmed": true,
+      "years": [
+        2016,
+        2016
+      ]
+    },
+    {
+      "id": "2019",
+      "filename": "2019.jpg",
+      "original": "./photos/originals/2019.jpg",
+      "full": "./photos/full/2019.webp",
+      "thumbnail": "./photos/thumbnails/2019.webp",
+      "width": 4032,
+      "height": 3024,
+      "series": null,
+      "seriesUnconfirmed": true,
+      "years": [
+        2019,
+        2019
+      ],
+      "date": "2019-11-11"
+    },
+    {
+      "id": "2022",
+      "filename": "2022.jpg",
+      "original": "./photos/originals/2022.jpg",
+      "full": "./photos/full/2022.webp",
+      "thumbnail": "./photos/thumbnails/2022.webp",
+      "width": 4032,
+      "height": 3024,
+      "series": null,
+      "seriesUnconfirmed": true,
+      "years": [
+        2022,
+        2022
+      ],
+      "date": "2022-03-29"
+    },
+    {
+      "id": "2025",
+      "filename": "2025.heif",
+      "original": "./photos/originals/2025.heif",
+      "full": "./photos/full/2025.webp",
+      "thumbnail": "./photos/thumbnails/2025.webp",
+      "width": 3024,
+      "height": 4032,
+      "series": null,
+      "seriesUnconfirmed": true,
+      "years": [
+        2024,
+        2024
+      ],
+      "date": "2024-11-12"
+    },
+    {
+      "id": "2026.1",
+      "filename": "2026.1.jpg",
+      "original": "./photos/originals/2026.1.jpg",
+      "full": "./photos/full/2026.1.webp",
+      "thumbnail": "./photos/thumbnails/2026.1.webp",
+      "width": 1920,
+      "height": 2560,
+      "series": null,
+      "seriesUnconfirmed": true,
+      "years": [
+        2026,
+        2026
+      ]
+    },
+    {
+      "id": "2026.2",
+      "filename": "2026.2.jpg",
+      "original": "./photos/originals/2026.2.jpg",
+      "full": "./photos/full/2026.2.webp",
+      "thumbnail": "./photos/thumbnails/2026.2.webp",
+      "width": 2560,
+      "height": 1920,
+      "series": null,
+      "seriesUnconfirmed": true,
+      "years": [
+        2026,
+        2026
+      ]
     }
   ],
   "notes": [
     "Снимок 1954-1957.1 указан в исходном сообщении дважды. В каталоге он учтён один раз.",
     "1938.1 и 1938.1var2 — варианты одного снимка, 1957-1960.3 и 1957-1960.3.var2 — другого. В альбоме используются версии var2.",
-    "Даты серий не означают точные даты съёмки отдельных фотографий."
+    "Даты серий не означают точные даты съёмки отдельных фотографий.",
+    "Для 2016.jpg, 2026.1.jpg и 2026.2.jpg годы взяты из имён файлов. Для 2019.jpg и 2022.jpg даты съёмки взяты из EXIF.",
+    "Для 2025.heif дата съёмки взята из EXIF и XMP. Исходное имя файла содержит 2025 год."
   ]
 }

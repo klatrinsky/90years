@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 
 from PIL import Image, ImageOps
 
-from photo_catalog import ROOT, VARIANTS, fit_size, load_catalog
+from photo_catalog import HEIF_SUFFIXES, ROOT, VARIANTS, fit_size, load_catalog
 
 STATE = Path(__file__).with_name("photo-derivatives.json")
 RECIPE = {"resampling": "LANCZOS", "method": 6, "variants": VARIANTS}
@@ -37,6 +37,13 @@ def write_webp(image, path, size, quality, profile):
 
 def main():
     catalog, _ = load_catalog()
+    if any(Path(photo["filename"]).suffix.lower() in HEIF_SUFFIXES for photo in catalog["photos"]):
+        try:
+            from pillow_heif import register_heif_opener
+        except ImportError as error:
+            raise SystemExit("Для обработки оригиналов HEIF установите Pillow-Heif.") from error
+        register_heif_opener()
+
     recipe = json.loads(json.dumps(RECIPE))
     previous = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     known = previous.get("sources", {}) if previous.get("recipe") == recipe else {}
