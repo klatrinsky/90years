@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>География жизни — 90 лет истории</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../css/main.css">
+  <link rel="stylesheet" href="preview.css">
+  <script type="module" src="preview.mjs"></script>
+</head>
+<body>
+  <main class="map-preview">
+    <h1>География жизни</h1>
+    <figure>
+      <svg class="map" role="img" aria-labelledby="map-title map-description">
+        <title id="map-title">Восточная Европа и Прикаспий</title>
+        <desc id="map-description">Физическая карта с местами из семейного архива.</desc>
+        <g id="map-content">
+          <image id="map-base" href="../../maps/physical.svg"/>
+          <g id="map-leaders"></g>
+          <g id="map-points"></g>
+          <g id="map-labels"></g>
+        </g>
+      </svg>
+      <figcaption class="map-caption">
+        <ul class="map-legend" aria-label="Обозначения">
+          <li><span class="legend-dot" aria-hidden="true"></span>Место съёмки указано в архиве</li>
+          <li><span class="legend-dot context" aria-hidden="true"></span>Место упомянуто в архиве</li>
+        </ul>
+        <span class="map-credit">Картографическая основа · Natural Earth</span>
+      </figcaption>
+    </figure>
+    <p id="map-status" role="status" hidden></p>
+    <noscript><p>Для отображения меток нужен JavaScript.</p></noscript>
+  </main>
+</body>
+</html>

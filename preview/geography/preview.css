@@ -1,0 +1,83 @@
+.map-preview {
+  max-inline-size: 67rem;
+  margin-inline: auto;
+  padding: clamp(0.75rem, 3vw, 2rem);
+}
+
+.map-preview h1 {
+  max-inline-size: none;
+  margin: 0 0 0.65em;
+  font: 400 clamp(2rem, 5vw, 3.5rem) / 1.1 var(--headings);
+}
+
+.map-preview figure {
+  margin: 0;
+}
+
+.map {
+  display: block;
+  inline-size: 100%;
+  border: 1px solid var(--rule);
+  background: #cedbdb;
+}
+
+#map-points circle,
+#map-leaders line {
+  fill: var(--focus);
+  stroke: var(--focus);
+}
+
+#map-points .context {
+  fill: var(--mat);
+}
+
+#map-labels {
+  fill: var(--ink);
+  stroke: var(--mat);
+  stroke-linejoin: round;
+  paint-order: stroke;
+  font-weight: 650;
+}
+
+.map-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  padding-block-start: 0.8rem;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.map-legend li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+.legend-dot {
+  flex: 0 0 auto;
+  inline-size: 0.65em;
+  block-size: 0.65em;
+  border: 2px solid var(--focus);
+  border-radius: 50%;
+  background: var(--focus);
+}
+
+.legend-dot.context {
+  background: var(--mat);
+}
+
+.map-credit {
+  font-size: 0.875rem;
+}

@@ -145,8 +145,9 @@ for (let parallel = 30; parallel <= 70; parallel += 10) {
 const linesOf = (features) => features.flatMap(({ geometry }) => (
   geometry.type === "LineString" ? [geometry.coordinates] : geometry.coordinates
 ));
+const regionalRivers = new Set(["Daugava", "Dniester", "Don", "Neva", "Vistula"]);
 const majorRivers = rivers.filter(({ properties }) => properties.featurecla === "River" && (
-  properties.scalerank <= 4 || ["Don", "Dniester", "Kuban", "Daugava", "Western Dvina"].includes(properties.name_en)
+  properties.scalerank <= 4 || regionalRivers.has(properties.name)
 ));
 const layer = (id, style, data) => `  <path id="${id}" ${style} d="${data}"/>`;
 const svg = [
