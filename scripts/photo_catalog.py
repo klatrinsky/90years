@@ -6,7 +6,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "content/photos.json"
-ORIGINALS = ROOT / "photos/originals"
 VARIANTS = {
     "full": (2400, 95),
     "thumbnail": (600, 85),
@@ -18,11 +17,8 @@ def load_catalog():
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     photos = catalog["photos"]
     series = {group["id"]: group for group in catalog["series"]}
-    by_id = {photo["id"]: photo for photo in photos}
-    if len(by_id) != len(photos) or len(series) != len(catalog["series"]):
+    if len({photo["id"] for photo in photos}) != len(photos) or len(series) != len(catalog["series"]):
         raise ValueError("Идентификаторы снимков и серий должны быть уникальными.")
-    if {photo["filename"] for photo in photos} != {file.name for file in ORIGINALS.iterdir()}:
-        raise ValueError("Список исходных файлов в каталоге не совпадает со списком файлов на диске.")
     for photo in photos:
         filename = Path(photo["filename"])
         if filename.name != str(filename) or filename.suffix.lower() not in {
@@ -30,7 +26,6 @@ def load_catalog():
         }:
             raise ValueError(f"Недопустимое имя исходника: {filename}")
         expected = {
-            "original": f"./photos/originals/{filename}",
             "full": f"./photos/full/{filename.stem}.webp",
             "thumbnail": f"./photos/thumbnails/{filename.stem}.webp",
         }
@@ -42,10 +37,7 @@ def load_catalog():
             if value := photo.get(key):
                 if date.fromisoformat(value).isoformat() != value:
                     raise ValueError(f"Укажите точную дату в формате ГГГГ-ММ-ДД: {filename}")
-        if primary := photo.get("alternativeOf"):
-            if primary not in by_id or by_id[primary].get("alternativeOf"):
-                raise ValueError(f"Недопустимая ссылка на основную версию: {filename}")
-    for key in ("original", *VARIANTS):
+    for key in VARIANTS:
         if len({photo[key] for photo in photos}) != len(photos):
             raise ValueError(f"Пути в поле {key} должны быть уникальными.")
     return catalog, series

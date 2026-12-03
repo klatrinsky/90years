@@ -19,7 +19,6 @@ function photoDate(photo, series) {
 function collectGalleryGroups(photos, series) {
   const groups = new Map();
   for (const photo of photos) {
-    if (photo.alternativeOf) continue;
     const source = series.get(photo.series);
     const confirmed = source && !source.provisional && !photo.seriesUnconfirmed;
     const years = source && !photo.seriesUnconfirmed ? source.years : photo.years;
