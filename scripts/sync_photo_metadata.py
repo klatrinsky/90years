@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 
 from PIL import Image
 
-from photo_catalog import ROOT, load_catalog
+from photo_catalog import HEIF_SUFFIXES, ROOT, load_catalog
 
 NS = {
     "x": "adobe:ns:meta/",
@@ -206,11 +206,18 @@ def main():
         parser.error("Установите Exiv2 с поддержкой записи XMP в PNG, JPEG и WebP.")
     catalog, series = load_catalog()
     changes = 0
+    skipped = 0
     for photo in catalog["photos"]:
         values = fields(photo, series.get(photo["series"], {}))
-        for key in ("original", "full"):
-            changes += sync(ROOT / photo[key], values, args.check)
-    print(f"Проверено файлов: {2 * len(catalog['photos'])}. Обновлено: {changes}.")
+        original = ROOT / photo["original"]
+        if original.suffix.lower() in HEIF_SUFFIXES:
+            # Exiv2 не поддерживает запись XMP в оригиналы HEIF.
+            skipped += 1
+        else:
+            changes += sync(original, values, args.check)
+        changes += sync(ROOT / photo["full"], values, args.check)
+    print(f"Проверено файлов: {2 * len(catalog['photos']) - skipped}. Обновлено: {changes}. "
+          f"Пропущено оригиналов HEIF: {skipped}.")
 
 
 if __name__ == "__main__":

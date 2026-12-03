@@ -11,6 +11,7 @@ VARIANTS = {
     "full": (2400, 95),
     "thumbnail": (600, 85),
 }
+HEIF_SUFFIXES = {".heic", ".heif"}
 
 
 def load_catalog():
@@ -24,7 +25,9 @@ def load_catalog():
         raise ValueError("Список исходных файлов в каталоге не совпадает со списком файлов на диске.")
     for photo in photos:
         filename = Path(photo["filename"])
-        if filename.name != str(filename) or filename.suffix.lower() not in {".png", ".jpg", ".jpeg"}:
+        if filename.name != str(filename) or filename.suffix.lower() not in {
+            ".png", ".jpg", ".jpeg", *HEIF_SUFFIXES
+        }:
             raise ValueError(f"Недопустимое имя исходника: {filename}")
         expected = {
             "original": f"./photos/originals/{filename}",
