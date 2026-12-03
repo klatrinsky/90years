@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "content/photos.json"
+PLACES = ROOT / "content/places.json"
 VARIANTS = {
     "full": (2400, 95),
     "thumbnail": (600, 85),
@@ -41,6 +42,33 @@ def load_catalog():
         if len({photo[key] for photo in photos}) != len(photos):
             raise ValueError(f"Пути в поле {key} должны быть уникальными.")
     return catalog, series
+
+
+def validate_photo_places(photos):
+    places = json.loads(PLACES.read_text(encoding="utf-8"))
+    places_by_id = {}
+    for place in places:
+        place_id = place["id"]
+        if not isinstance(place_id, str) or not place_id or place_id in places_by_id:
+            raise ValueError(f"Недопустимый или повторяющийся идентификатор места: {place_id!r}")
+        if place["confidence"] not in {"confirmed", "series", "context"}:
+            raise ValueError(f"Неизвестная степень достоверности места: {place_id}")
+        latitude, longitude = place["latitude"], place["longitude"]
+        if (latitude, longitude) != (None, None) and (
+            type(latitude) not in (int, float) or not -90 <= latitude <= 90
+            or type(longitude) not in (int, float) or not -180 <= longitude <= 180
+        ):
+            raise ValueError(f"Укажите допустимую пару координат или два значения null: {place_id}")
+        places_by_id[place_id] = place
+
+    for photo in photos:
+        place_id = photo["placeId"]
+        if place_id is None:
+            continue
+        if not isinstance(place_id, str) or place_id not in places_by_id:
+            raise ValueError(f"Неизвестное место снимка {photo['id']}: {place_id!r}")
+        if places_by_id[place_id]["confidence"] == "context":
+            raise ValueError(f"Место съёмки требует подтверждения: {photo['id']}")
 
 
 def fit_size(size, limit):

@@ -167,7 +167,8 @@
         1937,
         1937
       ],
-      "title": "Карапуз"
+      "title": "Карапуз",
+      "placeId": null
     },
     {
       "id": "1937.2",
@@ -184,7 +185,8 @@
       "caption": "Михаил Алексеевич, отец",
       "people": [
         "Михаил Алексеевич"
-      ]
+      ],
+      "placeId": null
     },
     {
       "id": "1937.3",
@@ -201,7 +203,8 @@
       "caption": "Евдокия Матвеевна, мать",
       "people": [
         "Евдокия Матвеевна"
-      ]
+      ],
+      "placeId": null
     },
     {
       "id": "1938.1var2",
@@ -214,7 +217,8 @@
       "years": [
         1938,
         1938
-      ]
+      ],
+      "placeId": null
     },
     {
       "id": "1944.1",
@@ -225,7 +229,8 @@
       "height": 1020,
       "series": "childhood",
       "inscription": "Дорогому папочке от Вени, 10 декабря 1944 г.",
-      "inscriptionDate": "1944-12-10"
+      "inscriptionDate": "1944-12-10",
+      "placeId": null
     },
     {
       "id": "1946-1949.1",
@@ -240,7 +245,8 @@
         1949
       ],
       "approximate": true,
-      "seriesUnconfirmed": true
+      "seriesUnconfirmed": true,
+      "placeId": null
     },
     {
       "id": "1946-1949.2",
@@ -255,7 +261,8 @@
         1949
       ],
       "approximate": true,
-      "seriesUnconfirmed": true
+      "seriesUnconfirmed": true,
+      "placeId": null
     },
     {
       "id": "1946.1",
@@ -270,7 +277,8 @@
         1946
       ],
       "approximate": true,
-      "seriesUnconfirmed": true
+      "seriesUnconfirmed": true,
+      "placeId": null
     },
     {
       "id": "1949-1954.1",
@@ -281,7 +289,8 @@
       "height": 1610,
       "series": "pskov",
       "inscription": "Я и Дозор",
-      "notes": "Собаку звали Дозор"
+      "notes": "Собаку звали Дозор",
+      "placeId": "pskov"
     },
     {
       "id": "1949-1954.2",
@@ -291,7 +300,8 @@
       "width": 1470,
       "height": 1070,
       "series": "pskov",
-      "inscription": "Семья"
+      "inscription": "Семья",
+      "placeId": "pskov"
     },
     {
       "id": "1949-1954.3",
@@ -301,7 +311,8 @@
       "width": 1461,
       "height": 1077,
       "series": "pskov",
-      "inscription": "Я с Читой"
+      "inscription": "Я с Читой",
+      "placeId": "pskov"
     },
     {
       "id": "1949-1954.4",
@@ -311,7 +322,8 @@
       "width": 1483,
       "height": 1061,
       "series": "pskov",
-      "inscription": "С Мамой"
+      "inscription": "С Мамой",
+      "placeId": "pskov"
     },
     {
       "id": "1949-1954.5",
@@ -321,7 +333,8 @@
       "width": 999,
       "height": 1575,
       "series": "pskov",
-      "inscription": "Мой класс"
+      "inscription": "Мой класс",
+      "placeId": "pskov"
     },
     {
       "id": "1954-1957.1",
@@ -330,7 +343,8 @@
       "thumbnail": "./photos/thumbnails/1954-1957.1.webp",
       "width": 1483,
       "height": 1061,
-      "series": "cadet"
+      "series": "cadet",
+      "placeId": null
     },
     {
       "id": "1954-1957.2",
@@ -339,7 +353,8 @@
       "thumbnail": "./photos/thumbnails/1954-1957.2.webp",
       "width": 1048,
       "height": 1501,
-      "series": "cadet"
+      "series": "cadet",
+      "placeId": null
     },
     {
       "id": "1954-1957.3",
@@ -348,7 +363,8 @@
       "thumbnail": "./photos/thumbnails/1954-1957.3.webp",
       "width": 1474,
       "height": 1067,
-      "series": "cadet"
+      "series": "cadet",
+      "placeId": null
     },
     {
       "id": "1954-1957.4",
@@ -363,7 +379,8 @@
         1957
       ],
       "approximate": true,
-      "seriesUnconfirmed": true
+      "seriesUnconfirmed": true,
+      "placeId": null
     },
     {
       "id": "1957-1960.1",
@@ -373,7 +390,8 @@
       "width": 1561,
       "height": 1008,
       "series": "first-service",
-      "inscription": "мой боевой расчет. Специалисты 1 класса за 1-й год службы"
+      "inscription": "мой боевой расчет. Специалисты 1 класса за 1-й год службы",
+      "placeId": null
     },
     {
       "id": "1957-1960.2",
@@ -383,7 +401,8 @@
       "width": 1573,
       "height": 1000,
       "series": "first-service",
-      "inscription": "я и брат"
+      "inscription": "я и брат",
+      "placeId": null
     },
     {
       "id": "1957-1960.3.var2",
@@ -392,7 +411,8 @@
       "thumbnail": "./photos/thumbnails/1957-1960.3.var2.webp",
       "width": 1514,
       "height": 1039,
-      "series": "first-service"
+      "series": "first-service",
+      "placeId": null
     },
     {
       "id": "1957-1960.4",
@@ -402,7 +422,8 @@
       "width": 1485,
       "height": 1059,
       "series": "first-service",
-      "inscription": "я и сослуживцы"
+      "inscription": "я и сослуживцы",
+      "placeId": null
     },
     {
       "id": "1960-1965.1",
@@ -411,7 +432,8 @@
       "thumbnail": "./photos/thumbnails/1960-1965.1.webp",
       "width": 1493,
       "height": 1054,
-      "series": "kvirtu"
+      "series": "kvirtu",
+      "placeId": "kyiv"
     },
     {
       "id": "1960-1965.2",
@@ -420,7 +442,8 @@
       "thumbnail": "./photos/thumbnails/1960-1965.2.webp",
       "width": 1068,
       "height": 1472,
-      "series": "kvirtu"
+      "series": "kvirtu",
+      "placeId": "kyiv"
     },
     {
       "id": "1960-1965.3",
@@ -429,7 +452,8 @@
       "thumbnail": "./photos/thumbnails/1960-1965.3.webp",
       "width": 1562,
       "height": 1007,
-      "series": "kvirtu"
+      "series": "kvirtu",
+      "placeId": "kyiv"
     },
     {
       "id": "1960-1965.4",
@@ -438,7 +462,8 @@
       "thumbnail": "./photos/thumbnails/1960-1965.4.webp",
       "width": 1532,
       "height": 1027,
-      "series": "kvirtu"
+      "series": "kvirtu",
+      "placeId": "kyiv"
     },
     {
       "id": "1960-1965.5",
@@ -447,7 +472,8 @@
       "thumbnail": "./photos/thumbnails/1960-1965.5.webp",
       "width": 1515,
       "height": 1038,
-      "series": "kvirtu"
+      "series": "kvirtu",
+      "placeId": "kyiv"
     },
     {
       "id": "1960-1965.6",
@@ -456,7 +482,8 @@
       "thumbnail": "./photos/thumbnails/1960-1965.6.webp",
       "width": 1421,
       "height": 1107,
-      "series": "kvirtu"
+      "series": "kvirtu",
+      "placeId": "kyiv"
     },
     {
       "id": "1961.1",
@@ -465,7 +492,8 @@
       "thumbnail": "./photos/thumbnails/1961.1.webp",
       "width": 1053,
       "height": 1493,
-      "series": "hunt"
+      "series": "hunt",
+      "placeId": "yamm"
     },
     {
       "id": "1961.2",
@@ -474,7 +502,8 @@
       "thumbnail": "./photos/thumbnails/1961.2.webp",
       "width": 1484,
       "height": 1060,
-      "series": "hunt"
+      "series": "hunt",
+      "placeId": "yamm"
     },
     {
       "id": "1962.1",
@@ -483,7 +512,8 @@
       "thumbnail": "./photos/thumbnails/1962.1.webp",
       "width": 1488,
       "height": 1057,
-      "series": "wedding"
+      "series": "wedding",
+      "placeId": "pskov"
     },
     {
       "id": "1962.2",
@@ -492,7 +522,8 @@
       "thumbnail": "./photos/thumbnails/1962.2.webp",
       "width": 1505,
       "height": 1045,
-      "series": "wedding"
+      "series": "wedding",
+      "placeId": "pskov"
     },
     {
       "id": "1962.3",
@@ -501,7 +532,8 @@
       "thumbnail": "./photos/thumbnails/1962.3.webp",
       "width": 1019,
       "height": 1543,
-      "series": "wedding"
+      "series": "wedding",
+      "placeId": "pskov"
     },
     {
       "id": "1962.4",
@@ -510,7 +542,8 @@
       "thumbnail": "./photos/thumbnails/1962.4.webp",
       "width": 1037,
       "height": 1516,
-      "series": "wedding"
+      "series": "wedding",
+      "placeId": "pskov"
     },
     {
       "id": "1963.1",
@@ -519,7 +552,8 @@
       "thumbnail": "./photos/thumbnails/1963.1.webp",
       "width": 1613,
       "height": 975,
-      "series": "daughter"
+      "series": "daughter",
+      "placeId": "kyiv"
     },
     {
       "id": "1963.2",
@@ -528,7 +562,8 @@
       "thumbnail": "./photos/thumbnails/1963.2.webp",
       "width": 2048,
       "height": 1756,
-      "series": "daughter"
+      "series": "daughter",
+      "placeId": "kyiv"
     },
     {
       "id": "1966-1988.1",
@@ -537,7 +572,8 @@
       "thumbnail": "./photos/thumbnails/1966-1988.1.webp",
       "width": 1122,
       "height": 1402,
-      "series": "service"
+      "series": "service",
+      "placeId": null
     },
     {
       "id": "1966-1988.2",
@@ -546,7 +582,8 @@
       "thumbnail": "./photos/thumbnails/1966-1988.2.webp",
       "width": 1122,
       "height": 1402,
-      "series": "service"
+      "series": "service",
+      "placeId": null
     },
     {
       "id": "1966-1988.3",
@@ -555,7 +592,8 @@
       "thumbnail": "./photos/thumbnails/1966-1988.3.webp",
       "width": 1122,
       "height": 1402,
-      "series": "service"
+      "series": "service",
+      "placeId": null
     },
     {
       "id": "1966-1988.4",
@@ -564,7 +602,8 @@
       "thumbnail": "./photos/thumbnails/1966-1988.4.webp",
       "width": 1122,
       "height": 1402,
-      "series": "service"
+      "series": "service",
+      "placeId": null
     },
     {
       "id": "1972.1",
@@ -573,7 +612,8 @@
       "thumbnail": "./photos/thumbnails/1972.1.webp",
       "width": 1448,
       "height": 1086,
-      "series": "dissertation"
+      "series": "dissertation",
+      "placeId": null
     },
     {
       "id": "1972.2",
@@ -582,7 +622,8 @@
       "thumbnail": "./photos/thumbnails/1972.2.webp",
       "width": 1086,
       "height": 1448,
-      "series": "dissertation"
+      "series": "dissertation",
+      "placeId": null
     },
     {
       "id": "1972.3",
@@ -591,7 +632,8 @@
       "thumbnail": "./photos/thumbnails/1972.3.webp",
       "width": 1086,
       "height": 1448,
-      "series": "dissertation"
+      "series": "dissertation",
+      "placeId": null
     },
     {
       "id": "1988.1",
@@ -600,7 +642,8 @@
       "thumbnail": "./photos/thumbnails/1988.1.webp",
       "width": 1448,
       "height": 1086,
-      "series": "grandson"
+      "series": "grandson",
+      "placeId": null
     },
     {
       "id": "1988.2",
@@ -609,7 +652,8 @@
       "thumbnail": "./photos/thumbnails/1988.2.webp",
       "width": 1448,
       "height": 1086,
-      "series": "grandson"
+      "series": "grandson",
+      "placeId": null
     },
     {
       "id": "1988.3",
@@ -618,7 +662,8 @@
       "thumbnail": "./photos/thumbnails/1988.3.webp",
       "width": 1448,
       "height": 1086,
-      "series": "grandson"
+      "series": "grandson",
+      "placeId": null
     },
     {
       "id": "1988.4",
@@ -627,7 +672,8 @@
       "thumbnail": "./photos/thumbnails/1988.4.webp",
       "width": 1448,
       "height": 1086,
-      "series": "grandson"
+      "series": "grandson",
+      "placeId": null
     },
     {
       "id": "1988.5",
@@ -636,7 +682,8 @@
       "thumbnail": "./photos/thumbnails/1988.5.webp",
       "width": 1448,
       "height": 1086,
-      "series": "grandson"
+      "series": "grandson",
+      "placeId": null
     },
     {
       "id": "N16.1",
@@ -645,7 +692,8 @@
       "thumbnail": "./photos/thumbnails/N16.1.webp",
       "width": 2280,
       "height": 3470,
-      "series": "later"
+      "series": "later",
+      "placeId": null
     },
     {
       "id": "N16.2",
@@ -654,7 +702,8 @@
       "thumbnail": "./photos/thumbnails/N16.2.webp",
       "width": 3488,
       "height": 2320,
-      "series": "later"
+      "series": "later",
+      "placeId": null
     },
     {
       "id": "N16.3",
@@ -663,7 +712,8 @@
       "thumbnail": "./photos/thumbnails/N16.3.webp",
       "width": 2295,
       "height": 3485,
-      "series": "later"
+      "series": "later",
+      "placeId": null
     },
     {
       "id": "N16.4",
@@ -672,7 +722,8 @@
       "thumbnail": "./photos/thumbnails/N16.4.webp",
       "width": 3369,
       "height": 2366,
-      "series": "later"
+      "series": "later",
+      "placeId": null
     },
     {
       "id": "N16.5",
@@ -681,7 +732,8 @@
       "thumbnail": "./photos/thumbnails/N16.5.webp",
       "width": 2040,
       "height": 2910,
-      "series": "later"
+      "series": "later",
+      "placeId": null
     },
     {
       "id": "2016",
@@ -695,7 +747,8 @@
       "years": [
         2016,
         2016
-      ]
+      ],
+      "placeId": null
     },
     {
       "id": "2019",
@@ -710,7 +763,8 @@
         2019,
         2019
       ],
-      "date": "2019-11-11"
+      "date": "2019-11-11",
+      "placeId": null
     },
     {
       "id": "2022",
@@ -725,7 +779,8 @@
         2022,
         2022
       ],
-      "date": "2022-03-29"
+      "date": "2022-03-29",
+      "placeId": null
     },
     {
       "id": "2025",
@@ -740,7 +795,8 @@
         2024,
         2024
       ],
-      "date": "2024-11-12"
+      "date": "2024-11-12",
+      "placeId": null
     },
     {
       "id": "2026.1",
@@ -754,7 +810,8 @@
       "years": [
         2026,
         2026
-      ]
+      ],
+      "placeId": null
     },
     {
       "id": "2026.2",
@@ -768,7 +825,8 @@
       "years": [
         2026,
         2026
-      ]
+      ],
+      "placeId": null
     }
   ],
   "notes": [

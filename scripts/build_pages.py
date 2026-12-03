@@ -6,12 +6,12 @@ import json
 from pathlib import Path
 from shutil import copy2
 
-from photo_catalog import ROOT, VARIANTS, load_catalog
+from photo_catalog import ROOT, VARIANTS, load_catalog, validate_photo_places
 
 SITE_FILES = (
     "index.html", "robots.txt", "css/main.css",
     "js/main.js", "js/gallery.js", "js/photo-viewer.js",
-    "content/album.json", "content/biography.json", "content/photos.json",
+    "content/album.json", "content/biography.json", "content/photos.json", "content/places.json",
 )
 
 
@@ -20,6 +20,7 @@ def main():
     parser.add_argument("destination", type=Path, help="новый каталог для сборки")
     args = parser.parse_args()
     catalog, _ = load_catalog()
+    validate_photo_places(catalog["photos"])
     photos = {Path(photo[key]) for photo in catalog["photos"] for key in VARIANTS}
     files = {Path(path) for path in SITE_FILES} | photos
 
