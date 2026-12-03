@@ -158,7 +158,6 @@
     {
       "id": "1937.1",
       "filename": "1937.1.png",
-      "original": "./photos/originals/1937.1.png",
       "full": "./photos/full/1937.1.webp",
       "thumbnail": "./photos/thumbnails/1937.1.webp",
       "width": 1137,
@@ -173,7 +172,6 @@
     {
       "id": "1937.2",
       "filename": "1937.2.png",
-      "original": "./photos/originals/1937.2.png",
       "full": "./photos/full/1937.2.webp",
       "thumbnail": "./photos/thumbnails/1937.2.webp",
       "width": 1086,
@@ -191,7 +189,6 @@
     {
       "id": "1937.3",
       "filename": "1937.3.png",
-      "original": "./photos/originals/1937.3.png",
       "full": "./photos/full/1937.3.webp",
       "thumbnail": "./photos/thumbnails/1937.3.webp",
       "width": 1005,
@@ -207,24 +204,8 @@
       ]
     },
     {
-      "id": "1938.1",
-      "filename": "1938.1.png",
-      "original": "./photos/originals/1938.1.png",
-      "full": "./photos/full/1938.1.webp",
-      "thumbnail": "./photos/thumbnails/1938.1.webp",
-      "width": 1457,
-      "height": 1080,
-      "series": "early",
-      "years": [
-        1938,
-        1938
-      ],
-      "alternativeOf": "1938.1var2"
-    },
-    {
       "id": "1938.1var2",
       "filename": "1938.1var2.png",
-      "original": "./photos/originals/1938.1var2.png",
       "full": "./photos/full/1938.1var2.webp",
       "thumbnail": "./photos/thumbnails/1938.1var2.webp",
       "width": 1456,
@@ -238,7 +219,6 @@
     {
       "id": "1944.1",
       "filename": "1944.1.png",
-      "original": "./photos/originals/1944.1.png",
       "full": "./photos/full/1944.1.webp",
       "thumbnail": "./photos/thumbnails/1944.1.webp",
       "width": 1542,
@@ -250,7 +230,6 @@
     {
       "id": "1946-1949.1",
       "filename": "1946-1949.1.png",
-      "original": "./photos/originals/1946-1949.1.png",
       "full": "./photos/full/1946-1949.1.webp",
       "thumbnail": "./photos/thumbnails/1946-1949.1.webp",
       "width": 1498,
@@ -266,7 +245,6 @@
     {
       "id": "1946-1949.2",
       "filename": "1946-1949.2.png",
-      "original": "./photos/originals/1946-1949.2.png",
       "full": "./photos/full/1946-1949.2.webp",
       "thumbnail": "./photos/thumbnails/1946-1949.2.webp",
       "width": 1474,
@@ -282,7 +260,6 @@
     {
       "id": "1946.1",
       "filename": "1946.1.png",
-      "original": "./photos/originals/1946.1.png",
       "full": "./photos/full/1946.1.webp",
       "thumbnail": "./photos/thumbnails/1946.1.webp",
       "width": 1540,
@@ -298,7 +275,6 @@
     {
       "id": "1949-1954.1",
       "filename": "1949-1954.1.png",
-      "original": "./photos/originals/1949-1954.1.png",
       "full": "./photos/full/1949-1954.1.webp",
       "thumbnail": "./photos/thumbnails/1949-1954.1.webp",
       "width": 977,
@@ -310,7 +286,6 @@
     {
       "id": "1949-1954.2",
       "filename": "1949-1954.2.png",
-      "original": "./photos/originals/1949-1954.2.png",
       "full": "./photos/full/1949-1954.2.webp",
       "thumbnail": "./photos/thumbnails/1949-1954.2.webp",
       "width": 1470,
@@ -321,7 +296,6 @@
     {
       "id": "1949-1954.3",
       "filename": "1949-1954.3.png",
-      "original": "./photos/originals/1949-1954.3.png",
       "full": "./photos/full/1949-1954.3.webp",
       "thumbnail": "./photos/thumbnails/1949-1954.3.webp",
       "width": 1461,
@@ -332,7 +306,6 @@
     {
       "id": "1949-1954.4",
       "filename": "1949-1954.4.png",
-      "original": "./photos/originals/1949-1954.4.png",
       "full": "./photos/full/1949-1954.4.webp",
       "thumbnail": "./photos/thumbnails/1949-1954.4.webp",
       "width": 1483,
@@ -343,7 +316,6 @@
     {
       "id": "1949-1954.5",
       "filename": "1949-1954.5.png",
-      "original": "./photos/originals/1949-1954.5.png",
       "full": "./photos/full/1949-1954.5.webp",
       "thumbnail": "./photos/thumbnails/1949-1954.5.webp",
       "width": 999,
@@ -354,7 +326,6 @@
     {
       "id": "1954-1957.1",
       "filename": "1954-1957.1.png",
-      "original": "./photos/originals/1954-1957.1.png",
       "full": "./photos/full/1954-1957.1.webp",
       "thumbnail": "./photos/thumbnails/1954-1957.1.webp",
       "width": 1483,
@@ -364,7 +335,6 @@
     {
       "id": "1954-1957.2",
       "filename": "1954-1957.2.png",
-      "original": "./photos/originals/1954-1957.2.png",
       "full": "./photos/full/1954-1957.2.webp",
       "thumbnail": "./photos/thumbnails/1954-1957.2.webp",
       "width": 1048,
@@ -374,7 +344,6 @@
     {
       "id": "1954-1957.3",
       "filename": "1954-1957.3.png",
-      "original": "./photos/originals/1954-1957.3.png",
       "full": "./photos/full/1954-1957.3.webp",
       "thumbnail": "./photos/thumbnails/1954-1957.3.webp",
       "width": 1474,
@@ -384,7 +353,6 @@
     {
       "id": "1954-1957.4",
       "filename": "1954-1957.4.png",
-      "original": "./photos/originals/1954-1957.4.png",
       "full": "./photos/full/1954-1957.4.webp",
       "thumbnail": "./photos/thumbnails/1954-1957.4.webp",
       "width": 1441,
@@ -400,7 +368,6 @@
     {
       "id": "1957-1960.1",
       "filename": "1957-1960.1.png",
-      "original": "./photos/originals/1957-1960.1.png",
       "full": "./photos/full/1957-1960.1.webp",
       "thumbnail": "./photos/thumbnails/1957-1960.1.webp",
       "width": 1561,
@@ -411,7 +378,6 @@
     {
       "id": "1957-1960.2",
       "filename": "1957-1960.2.png",
-      "original": "./photos/originals/1957-1960.2.png",
       "full": "./photos/full/1957-1960.2.webp",
       "thumbnail": "./photos/thumbnails/1957-1960.2.webp",
       "width": 1573,
@@ -420,20 +386,8 @@
       "inscription": "я и брат"
     },
     {
-      "id": "1957-1960.3",
-      "filename": "1957-1960.3.png",
-      "original": "./photos/originals/1957-1960.3.png",
-      "full": "./photos/full/1957-1960.3.webp",
-      "thumbnail": "./photos/thumbnails/1957-1960.3.webp",
-      "width": 1514,
-      "height": 1039,
-      "series": "first-service",
-      "alternativeOf": "1957-1960.3.var2"
-    },
-    {
       "id": "1957-1960.3.var2",
       "filename": "1957-1960.3.var2.png",
-      "original": "./photos/originals/1957-1960.3.var2.png",
       "full": "./photos/full/1957-1960.3.var2.webp",
       "thumbnail": "./photos/thumbnails/1957-1960.3.var2.webp",
       "width": 1514,
@@ -443,7 +397,6 @@
     {
       "id": "1957-1960.4",
       "filename": "1957-1960.4.png",
-      "original": "./photos/originals/1957-1960.4.png",
       "full": "./photos/full/1957-1960.4.webp",
       "thumbnail": "./photos/thumbnails/1957-1960.4.webp",
       "width": 1485,
@@ -454,7 +407,6 @@
     {
       "id": "1960-1965.1",
       "filename": "1960-1965.1.png",
-      "original": "./photos/originals/1960-1965.1.png",
       "full": "./photos/full/1960-1965.1.webp",
       "thumbnail": "./photos/thumbnails/1960-1965.1.webp",
       "width": 1493,
@@ -464,7 +416,6 @@
     {
       "id": "1960-1965.2",
       "filename": "1960-1965.2.png",
-      "original": "./photos/originals/1960-1965.2.png",
       "full": "./photos/full/1960-1965.2.webp",
       "thumbnail": "./photos/thumbnails/1960-1965.2.webp",
       "width": 1068,
@@ -474,7 +425,6 @@
     {
       "id": "1960-1965.3",
       "filename": "1960-1965.3.png",
-      "original": "./photos/originals/1960-1965.3.png",
       "full": "./photos/full/1960-1965.3.webp",
       "thumbnail": "./photos/thumbnails/1960-1965.3.webp",
       "width": 1562,
@@ -484,7 +434,6 @@
     {
       "id": "1960-1965.4",
       "filename": "1960-1965.4.png",
-      "original": "./photos/originals/1960-1965.4.png",
       "full": "./photos/full/1960-1965.4.webp",
       "thumbnail": "./photos/thumbnails/1960-1965.4.webp",
       "width": 1532,
@@ -494,7 +443,6 @@
     {
       "id": "1960-1965.5",
       "filename": "1960-1965.5.png",
-      "original": "./photos/originals/1960-1965.5.png",
       "full": "./photos/full/1960-1965.5.webp",
       "thumbnail": "./photos/thumbnails/1960-1965.5.webp",
       "width": 1515,
@@ -504,7 +452,6 @@
     {
       "id": "1960-1965.6",
       "filename": "1960-1965.6.png",
-      "original": "./photos/originals/1960-1965.6.png",
       "full": "./photos/full/1960-1965.6.webp",
       "thumbnail": "./photos/thumbnails/1960-1965.6.webp",
       "width": 1421,
@@ -514,7 +461,6 @@
     {
       "id": "1961.1",
       "filename": "1961.1.png",
-      "original": "./photos/originals/1961.1.png",
       "full": "./photos/full/1961.1.webp",
       "thumbnail": "./photos/thumbnails/1961.1.webp",
       "width": 1053,
@@ -524,7 +470,6 @@
     {
       "id": "1961.2",
       "filename": "1961.2.png",
-      "original": "./photos/originals/1961.2.png",
       "full": "./photos/full/1961.2.webp",
       "thumbnail": "./photos/thumbnails/1961.2.webp",
       "width": 1484,
@@ -534,7 +479,6 @@
     {
       "id": "1962.1",
       "filename": "1962.1.png",
-      "original": "./photos/originals/1962.1.png",
       "full": "./photos/full/1962.1.webp",
       "thumbnail": "./photos/thumbnails/1962.1.webp",
       "width": 1488,
@@ -544,7 +488,6 @@
     {
       "id": "1962.2",
       "filename": "1962.2.png",
-      "original": "./photos/originals/1962.2.png",
       "full": "./photos/full/1962.2.webp",
       "thumbnail": "./photos/thumbnails/1962.2.webp",
       "width": 1505,
@@ -554,7 +497,6 @@
     {
       "id": "1962.3",
       "filename": "1962.3.png",
-      "original": "./photos/originals/1962.3.png",
       "full": "./photos/full/1962.3.webp",
       "thumbnail": "./photos/thumbnails/1962.3.webp",
       "width": 1019,
@@ -564,7 +506,6 @@
     {
       "id": "1962.4",
       "filename": "1962.4.png",
-      "original": "./photos/originals/1962.4.png",
       "full": "./photos/full/1962.4.webp",
       "thumbnail": "./photos/thumbnails/1962.4.webp",
       "width": 1037,
@@ -574,7 +515,6 @@
     {
       "id": "1963.1",
       "filename": "1963.1.png",
-      "original": "./photos/originals/1963.1.png",
       "full": "./photos/full/1963.1.webp",
       "thumbnail": "./photos/thumbnails/1963.1.webp",
       "width": 1613,
@@ -584,7 +524,6 @@
     {
       "id": "1963.2",
       "filename": "1963.2.png",
-      "original": "./photos/originals/1963.2.png",
       "full": "./photos/full/1963.2.webp",
       "thumbnail": "./photos/thumbnails/1963.2.webp",
       "width": 2048,
@@ -594,7 +533,6 @@
     {
       "id": "1966-1988.1",
       "filename": "1966-1988.1.png",
-      "original": "./photos/originals/1966-1988.1.png",
       "full": "./photos/full/1966-1988.1.webp",
       "thumbnail": "./photos/thumbnails/1966-1988.1.webp",
       "width": 1122,
@@ -604,7 +542,6 @@
     {
       "id": "1966-1988.2",
       "filename": "1966-1988.2.png",
-      "original": "./photos/originals/1966-1988.2.png",
       "full": "./photos/full/1966-1988.2.webp",
       "thumbnail": "./photos/thumbnails/1966-1988.2.webp",
       "width": 1122,
@@ -614,7 +551,6 @@
     {
       "id": "1966-1988.3",
       "filename": "1966-1988.3.png",
-      "original": "./photos/originals/1966-1988.3.png",
       "full": "./photos/full/1966-1988.3.webp",
       "thumbnail": "./photos/thumbnails/1966-1988.3.webp",
       "width": 1122,
@@ -624,7 +560,6 @@
     {
       "id": "1966-1988.4",
       "filename": "1966-1988.4.png",
-      "original": "./photos/originals/1966-1988.4.png",
       "full": "./photos/full/1966-1988.4.webp",
       "thumbnail": "./photos/thumbnails/1966-1988.4.webp",
       "width": 1122,
@@ -634,7 +569,6 @@
     {
       "id": "1972.1",
       "filename": "1972.1.png",
-      "original": "./photos/originals/1972.1.png",
       "full": "./photos/full/1972.1.webp",
       "thumbnail": "./photos/thumbnails/1972.1.webp",
       "width": 1448,
@@ -644,7 +578,6 @@
     {
       "id": "1972.2",
       "filename": "1972.2.png",
-      "original": "./photos/originals/1972.2.png",
       "full": "./photos/full/1972.2.webp",
       "thumbnail": "./photos/thumbnails/1972.2.webp",
       "width": 1086,
@@ -654,7 +587,6 @@
     {
       "id": "1972.3",
       "filename": "1972.3.png",
-      "original": "./photos/originals/1972.3.png",
       "full": "./photos/full/1972.3.webp",
       "thumbnail": "./photos/thumbnails/1972.3.webp",
       "width": 1086,
@@ -664,7 +596,6 @@
     {
       "id": "1988.1",
       "filename": "1988.1.png",
-      "original": "./photos/originals/1988.1.png",
       "full": "./photos/full/1988.1.webp",
       "thumbnail": "./photos/thumbnails/1988.1.webp",
       "width": 1448,
@@ -674,7 +605,6 @@
     {
       "id": "1988.2",
       "filename": "1988.2.png",
-      "original": "./photos/originals/1988.2.png",
       "full": "./photos/full/1988.2.webp",
       "thumbnail": "./photos/thumbnails/1988.2.webp",
       "width": 1448,
@@ -684,7 +614,6 @@
     {
       "id": "1988.3",
       "filename": "1988.3.png",
-      "original": "./photos/originals/1988.3.png",
       "full": "./photos/full/1988.3.webp",
       "thumbnail": "./photos/thumbnails/1988.3.webp",
       "width": 1448,
@@ -694,7 +623,6 @@
     {
       "id": "1988.4",
       "filename": "1988.4.png",
-      "original": "./photos/originals/1988.4.png",
       "full": "./photos/full/1988.4.webp",
       "thumbnail": "./photos/thumbnails/1988.4.webp",
       "width": 1448,
@@ -704,7 +632,6 @@
     {
       "id": "1988.5",
       "filename": "1988.5.png",
-      "original": "./photos/originals/1988.5.png",
       "full": "./photos/full/1988.5.webp",
       "thumbnail": "./photos/thumbnails/1988.5.webp",
       "width": 1448,
@@ -714,7 +641,6 @@
     {
       "id": "N16.1",
       "filename": "N16.1.jpg",
-      "original": "./photos/originals/N16.1.jpg",
       "full": "./photos/full/N16.1.webp",
       "thumbnail": "./photos/thumbnails/N16.1.webp",
       "width": 2280,
@@ -724,7 +650,6 @@
     {
       "id": "N16.2",
       "filename": "N16.2.jpg",
-      "original": "./photos/originals/N16.2.jpg",
       "full": "./photos/full/N16.2.webp",
       "thumbnail": "./photos/thumbnails/N16.2.webp",
       "width": 3488,
@@ -734,7 +659,6 @@
     {
       "id": "N16.3",
       "filename": "N16.3.jpg",
-      "original": "./photos/originals/N16.3.jpg",
       "full": "./photos/full/N16.3.webp",
       "thumbnail": "./photos/thumbnails/N16.3.webp",
       "width": 2295,
@@ -744,7 +668,6 @@
     {
       "id": "N16.4",
       "filename": "N16.4.jpg",
-      "original": "./photos/originals/N16.4.jpg",
       "full": "./photos/full/N16.4.webp",
       "thumbnail": "./photos/thumbnails/N16.4.webp",
       "width": 3369,
@@ -754,7 +677,6 @@
     {
       "id": "N16.5",
       "filename": "N16.5.jpg",
-      "original": "./photos/originals/N16.5.jpg",
       "full": "./photos/full/N16.5.webp",
       "thumbnail": "./photos/thumbnails/N16.5.webp",
       "width": 2040,
@@ -764,7 +686,6 @@
     {
       "id": "2016",
       "filename": "2016.jpg",
-      "original": "./photos/originals/2016.jpg",
       "full": "./photos/full/2016.webp",
       "thumbnail": "./photos/thumbnails/2016.webp",
       "width": 1280,
@@ -779,7 +700,6 @@
     {
       "id": "2019",
       "filename": "2019.jpg",
-      "original": "./photos/originals/2019.jpg",
       "full": "./photos/full/2019.webp",
       "thumbnail": "./photos/thumbnails/2019.webp",
       "width": 4032,
@@ -795,7 +715,6 @@
     {
       "id": "2022",
       "filename": "2022.jpg",
-      "original": "./photos/originals/2022.jpg",
       "full": "./photos/full/2022.webp",
       "thumbnail": "./photos/thumbnails/2022.webp",
       "width": 4032,
@@ -811,7 +730,6 @@
     {
       "id": "2025",
       "filename": "2025.heif",
-      "original": "./photos/originals/2025.heif",
       "full": "./photos/full/2025.webp",
       "thumbnail": "./photos/thumbnails/2025.webp",
       "width": 3024,
@@ -827,7 +745,6 @@
     {
       "id": "2026.1",
       "filename": "2026.1.jpg",
-      "original": "./photos/originals/2026.1.jpg",
       "full": "./photos/full/2026.1.webp",
       "thumbnail": "./photos/thumbnails/2026.1.webp",
       "width": 1920,
@@ -842,7 +759,6 @@
     {
       "id": "2026.2",
       "filename": "2026.2.jpg",
-      "original": "./photos/originals/2026.2.jpg",
       "full": "./photos/full/2026.2.webp",
       "thumbnail": "./photos/thumbnails/2026.2.webp",
       "width": 2560,

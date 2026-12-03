@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Записывает и проверяет XMP без повторного сжатия изображений."""
+"""Записывает и проверяет XMP полноэкранных копий WebP без повторного сжатия."""
 
 import argparse
 from pathlib import Path
@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 
 from PIL import Image
 
-from photo_catalog import HEIF_SUFFIXES, ROOT, load_catalog
+from photo_catalog import ROOT, load_catalog
 
 NS = {
     "x": "adobe:ns:meta/",
@@ -56,25 +56,10 @@ def fields(photo, group):
     }
 
 
-def merge_packet(packet, values):
-    root = ET.fromstring(packet) if packet else ET.Element(name("x:xmpmeta"))
-    before = ET.tostring(root)
-    rdf = root if root.tag == name("rdf:RDF") else root.find(name("rdf:RDF"))
-    if rdf is None:
-        rdf = ET.SubElement(root, name("rdf:RDF"))
-
-    about = name("rdf:about")
-    descriptions = [node for node in rdf.findall(name("rdf:Description"))
-                    if not node.get(about) and not node.get(name("rdf:nodeID"))]
-    for node in descriptions:
-        for key in values:
-            node.attrib.pop(name(key), None)
-            for child in node.findall(name(key)):
-                node.remove(child)
-
-    description = descriptions[0] if descriptions else ET.SubElement(
-        rdf, name("rdf:Description"), {about: ""}
-    )
+def create_packet(values):
+    root = ET.Element(name("x:xmpmeta"))
+    rdf = ET.SubElement(root, name("rdf:RDF"))
+    description = ET.SubElement(rdf, name("rdf:Description"), {name("rdf:about"): ""})
     for key, (kind, value) in values.items():
         if not value:
             continue
@@ -91,8 +76,7 @@ def merge_packet(packet, values):
         else:
             field.text = value
 
-    after = ET.tostring(root, encoding="utf-8").replace(b"\r", b"&#13;")
-    return after, ET.tostring(root) == before
+    return ET.tostring(root, encoding="utf-8").replace(b"\r", b"&#13;")
 
 
 def exiv2(*arguments, input=None):
@@ -127,30 +111,6 @@ def clean_webp(data):
 def compressed_data(path):
     """Выделяет сжатые данные и параметры кодирования, исключая метаданные."""
     data = path.read_bytes()
-    if data.startswith(b"\x89PNG\r\n\x1a\n"):
-        offset = 8
-        chunks = []
-        while offset < len(data):
-            size, kind = struct.unpack_from(">I4s", data, offset)
-            end = offset + size + 12
-            if kind in {b"IHDR", b"PLTE", b"tRNS", b"IDAT"}:
-                chunks.append(data[offset:end])
-            offset = end
-        return chunks
-    if data.startswith(b"\xff\xd8"):
-        offset = 2
-        segments = []
-        while data[offset:offset + 1] == b"\xff":
-            start = offset
-            while data[offset] == 255:
-                offset += 1
-            marker = data[offset]
-            if marker == 0xDA:
-                return segments + [data[start:]]
-            size = int.from_bytes(data[offset + 1:offset + 3], "big")
-            offset += size + 1
-            if marker not in range(0xE0, 0xF0) and marker != 0xFE:
-                segments.append(data[start:offset])
     if data.startswith(b"RIFF") and data[8:12] == b"WEBP":
         return [chunk for kind, chunk in webp_chunks(data)
                 if kind in {b"VP8 ", b"VP8L", b"ALPH", b"ICCP"}]
@@ -170,16 +130,9 @@ def verify_unchanged(path, updated):
 
 def sync(path, values, check):
     original_packet = exiv2("-pX", str(path))
-    webp = path.suffix == ".webp"
-    if webp:
-        # В публикуемую копию попадают только поля, описанные в каталоге.
-        packet, _ = merge_packet(b"", values)
-        before = path.read_bytes()
-        matches = original_packet == packet and before == clean_webp(before)
-    else:
-        packet, matches = merge_packet(original_packet, values)
-
-    if matches:
+    packet = create_packet(values)
+    before = path.read_bytes()
+    if original_packet == packet and before == clean_webp(before):
         with Image.open(path) as image:
             image.load()
         return False
@@ -189,8 +142,7 @@ def sync(path, values, check):
         updated = Path(temp) / path.name
         shutil.copy2(path, updated)
         exiv2("-iX-", str(updated), input=packet)
-        if webp:
-            updated.write_bytes(clean_webp(updated.read_bytes()))
+        updated.write_bytes(clean_webp(updated.read_bytes()))
         if exiv2("-pX", str(updated)) != packet:
             raise ValueError(f"Не удалось проверить записанные поля XMP: {path.name}")
         verify_unchanged(path, updated)
@@ -203,21 +155,13 @@ def main():
     parser.add_argument("--check", action="store_true", help="проверить XMP без записи")
     args = parser.parse_args()
     if not shutil.which("exiv2"):
-        parser.error("Установите Exiv2 с поддержкой записи XMP в PNG, JPEG и WebP.")
+        parser.error("Установите Exiv2 с поддержкой записи XMP в WebP.")
     catalog, series = load_catalog()
     changes = 0
-    skipped = 0
     for photo in catalog["photos"]:
         values = fields(photo, series.get(photo["series"], {}))
-        original = ROOT / photo["original"]
-        if original.suffix.lower() in HEIF_SUFFIXES:
-            # Exiv2 не поддерживает запись XMP в оригиналы HEIF.
-            skipped += 1
-        else:
-            changes += sync(original, values, args.check)
         changes += sync(ROOT / photo["full"], values, args.check)
-    print(f"Проверено файлов: {2 * len(catalog['photos']) - skipped}. Обновлено: {changes}. "
-          f"Пропущено оригиналов HEIF: {skipped}.")
+    print(f"Проверено полноэкранных копий: {len(catalog['photos'])}. Обновлено: {changes}.")
 
 
 if __name__ == "__main__":

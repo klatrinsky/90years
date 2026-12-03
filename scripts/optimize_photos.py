@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Создаёт полноэкранные копии и миниатюры WebP из оригиналов."""
 
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -36,7 +37,14 @@ def write_webp(image, path, size, quality, profile):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("originals", type=Path, help="каталог с исходными фотографиями")
+    args = parser.parse_args()
     catalog, _ = load_catalog()
+    for photo in catalog["photos"]:
+        source = args.originals / photo["filename"]
+        if not source.is_file():
+            parser.error(f"Нет исходного файла: {source}")
     if any(Path(photo["filename"]).suffix.lower() in HEIF_SUFFIXES for photo in catalog["photos"]):
         try:
             from pillow_heif import register_heif_opener
@@ -51,7 +59,7 @@ def main():
     written = 0
 
     for photo in catalog["photos"]:
-        with Image.open(ROOT / photo["original"]) as source:
+        with Image.open(args.originals / photo["filename"]) as source:
             width, height = photo["width"], photo["height"]
             orientation = source.getexif().get(274, 1)
             if source.size != (width, height) or orientation != photo.get("orientation", 1):
