@@ -9,7 +9,8 @@ from shutil import copy2
 from photo_catalog import ROOT, VARIANTS, load_catalog, validate_photo_places
 
 SITE_FILES = (
-    "index.html", "robots.txt", "css/main.css",
+    "index.html", "robots.txt", "css/main.css", "css/geography.css",
+    "js/geography.mjs", "js/life-map.mjs", "js/map-labels.mjs", "js/map-projection.mjs", "maps/physical.svg",
     "js/main.js", "js/gallery.js", "js/photo-viewer.js",
     "content/album.json", "content/biography.json", "content/photos.json", "content/places.json",
 )

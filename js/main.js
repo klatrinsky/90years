@@ -79,7 +79,7 @@ async function loadContent(path, render, ...selectors) {
     if (!response.ok) {
       throw new Error(`Не удалось загрузить ${path} (HTTP ${response.status}).`);
     }
-    render(await response.json(), ...targets);
+    return await render(await response.json(), ...targets);
   } catch (error) {
     for (const target of targets) {
       target.replaceChildren(element("p", {
@@ -99,11 +99,25 @@ function updateHeaderHeight() {
 updateHeaderHeight();
 new ResizeObserver(updateHeaderHeight).observe(header);
 
+async function loadArchive(catalog, gallery, home) {
+  const geography = await loadContent("./content/places.json", async (places) => {
+    const { renderGeography } = await import("./geography.mjs");
+    return { places, renderGeography };
+  }, "#geography-content");
+  const placesById = new Map(geography?.places.map((place) => [place.id, place]));
+  let selectPlace;
+  const showOnMap = ({ placeId, id }) => selectPlace(placeId, id);
+  const archive = renderPhotoCatalog(catalog, gallery, home, placesById, showOnMap);
+  if (geography) {
+    selectPlace = geography.renderGeography(geography.places, archive, document.querySelector("#geography-content"));
+  }
+}
+
 const initialHash = location.hash;
 Promise.all([
   loadContent("./content/album.json", renderAlbum, "#home-content", "#greeting-content"),
   loadContent("./content/biography.json", renderBiography, "#biography-content"),
-  loadContent("./content/photos.json", renderPhotoCatalog, "#gallery-content", "#home-subject"),
+  loadContent("./content/photos.json", loadArchive, "#gallery-content", "#home-subject"),
 ]).then(() => {
   // При прямом переходе материалы могут сдвинуть заголовок после открытия страницы.
   if (initialHash && location.hash === initialHash) {

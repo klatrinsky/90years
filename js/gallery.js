@@ -16,7 +16,7 @@ function photoDate(photo, series) {
   return formatPeriod(photo.years ?? series?.years, photo.approximate ?? series?.approximate);
 }
 
-function collectGalleryGroups(photos, series) {
+function collectGalleryGroups(photos, series, placesById) {
   const groups = new Map();
   for (const photo of photos) {
     const source = series.get(photo.series);
@@ -33,7 +33,11 @@ function collectGalleryGroups(photos, series) {
         photos: [],
       });
     }
-    groups.get(key).photos.push({ ...photo, displayDate: photoDate(photo, source) });
+    groups.get(key).photos.push({
+      ...photo,
+      displayDate: photoDate(photo, source),
+      placeName: placesById.get(photo.placeId)?.name,
+    });
   }
 
   return Array.from(groups.values()).sort((a, b) => {
@@ -46,12 +50,12 @@ function collectGalleryGroups(photos, series) {
   });
 }
 
-function galleryPhoto(photo, index, openPhoto) {
+function galleryPhoto(photo, index, openPhoto, label = `Открыть фотографию ${index + 1}`) {
   const frame = element("figure", { className: "photo" });
   const button = element("button", { className: "photo-open" });
   button.type = "button";
   button.setAttribute("aria-haspopup", "dialog");
-  button.setAttribute("aria-label", `Открыть фотографию ${index + 1}`);
+  button.setAttribute("aria-label", label);
   button.addEventListener("click", () => openPhoto(index, button));
 
   const rotated = photo.orientation >= 5 && photo.orientation <= 8;
@@ -90,29 +94,41 @@ function galleryHeading(group) {
   return period;
 }
 
-function renderPhotoCatalog({ photos, series, subject }, gallery, home) {
+function renderPhotoCatalog({ photos, series, subject }, gallery, home, placesById, showOnMap) {
   home.replaceChildren(
     element("p", { className: "person-name", text: subject.name }),
     element("p", { className: "birth-date", text: archiveDateFormat.format(new Date(subject.birthDate)) }),
   );
 
-  const groups = collectGalleryGroups(photos, new Map(series.map((group) => [group.id, group])));
+  const seriesById = new Map(series.map((group) => [group.id, group]));
+  const groups = collectGalleryGroups(photos, seriesById, placesById);
+  const albumPhotos = groups.flatMap((group) => group.photos);
   if (!groups.length) {
     gallery.textContent = "Фотографии появятся здесь.";
-    return;
+    return { photos: albumPhotos, seriesById };
   }
 
-  const openPhoto = createPhotoViewer(groups.flatMap((group) => group.photos));
+  const openPhoto = createPhotoViewer(albumPhotos, showOnMap);
   let index = 0;
   const album = document.createDocumentFragment();
   for (const group of groups) {
     const period = galleryHeading(group);
     const grid = element("div", { className: "gallery-grid" });
     for (const photo of group.photos) {
-      grid.append(galleryPhoto(photo, index++, openPhoto));
+      const frame = galleryPhoto(photo, index++, openPhoto);
+      if (photo.placeName) {
+        const location = element("div", { className: "photo-location" });
+        const mapButton = element("button", { className: "photo-map-button", text: "Показать на карте" });
+        mapButton.type = "button";
+        mapButton.onclick = () => showOnMap(photo);
+        location.append(element("p", { text: `Место съёмки — ${photo.placeName}` }), mapButton);
+        frame.append(location);
+      }
+      grid.append(frame);
     }
     period.append(grid);
     album.append(period);
   }
   gallery.replaceChildren(album);
+  return { photos: albumPhotos, seriesById, openPhoto };
 }

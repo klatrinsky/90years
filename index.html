@@ -8,6 +8,7 @@
   <title>90 лет истории</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/geography.css">
   <script src="./js/photo-viewer.js" defer></script>
   <script src="./js/gallery.js" defer></script>
   <script src="./js/main.js" defer></script>
@@ -18,6 +19,7 @@
     <nav class="site-nav" aria-label="Разделы альбома">
       <a href="#home">Главная</a>
       <a href="#biography">Биография</a>
+      <a href="#geography">География жизни</a>
       <a href="#album">Фотоальбом</a>
       <a href="#greeting">Поздравление</a>
     </nav>
@@ -40,6 +42,12 @@
     <section class="section" aria-labelledby="biography">
       <h2 id="biography" tabindex="-1">Биография</h2>
       <div id="biography-content"></div>
+    </section>
+
+    <section class="section" aria-labelledby="geography">
+      <h2 id="geography" tabindex="-1">География жизни</h2>
+      <p>На карте отмечены населённые пункты, связанные с биографией и семейными фотографиями.</p>
+      <div id="geography-content"></div>
     </section>
 
     <section class="section" aria-labelledby="album">
@@ -69,6 +77,10 @@
       <div id="viewer-details" class="viewer-details" tabindex="0" aria-label="Сведения о фотографии">
         <p id="viewer-date"></p>
         <p id="viewer-caption"></p>
+        <div id="viewer-location" class="photo-location" hidden>
+          <p id="viewer-place"></p>
+          <button type="button" id="viewer-map" class="photo-map-button">Показать на карте</button>
+        </div>
         <div id="viewer-inscription" class="viewer-inscription" hidden>
           <p>Надпись на обороте</p>
           <blockquote><p id="viewer-quote"></p></blockquote>

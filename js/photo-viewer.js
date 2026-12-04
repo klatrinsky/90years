@@ -1,4 +1,4 @@
-function createPhotoViewer(photos) {
+function createPhotoViewer(photos, showOnMap) {
   const dialog = document.querySelector("#photo-viewer");
   const stage = dialog.querySelector("#viewer-stage");
   const image = dialog.querySelector("#viewer-image");
@@ -7,6 +7,9 @@ function createPhotoViewer(photos) {
   const details = dialog.querySelector("#viewer-details");
   const date = dialog.querySelector("#viewer-date");
   const caption = dialog.querySelector("#viewer-caption");
+  const location = dialog.querySelector("#viewer-location");
+  const place = dialog.querySelector("#viewer-place");
+  const mapButton = dialog.querySelector("#viewer-map");
   const inscription = dialog.querySelector("#viewer-inscription");
   const quote = dialog.querySelector("#viewer-quote");
   const close = dialog.querySelector("#viewer-close");
@@ -19,6 +22,7 @@ function createPhotoViewer(photos) {
   let current = 0;
   let opener;
   let scrollPosition;
+  let photoForMap;
   let zoom = 1;
   let x = 0;
   let y = 0;
@@ -57,7 +61,10 @@ function createPhotoViewer(photos) {
     caption.textContent = photo.caption || photo.title || "";
     quote.textContent = photo.inscription || "";
     inscription.hidden = !photo.inscription;
-    details.hidden = !date.textContent && !caption.textContent && inscription.hidden;
+    location.hidden = !photo.placeName;
+    place.textContent = photo.placeName ? `Место съёмки — ${photo.placeName}` : "";
+    if (location.hidden && document.activeElement === mapButton) close.focus();
+    details.hidden = !date.textContent && !caption.textContent && inscription.hidden && location.hidden;
     details.scrollTop = 0;
 
     // Пока загружается новый снимок, прежний кадр не виден.
@@ -90,6 +97,10 @@ function createPhotoViewer(photos) {
   }
 
   close.addEventListener("click", () => dialog.close());
+  mapButton.addEventListener("click", () => {
+    photoForMap = photos[current];
+    dialog.close();
+  });
   previous.addEventListener("click", () => navigate(-1));
   next.addEventListener("click", () => navigate(1));
   smaller.addEventListener("click", () => changeZoom(zoom / 1.5));
@@ -107,8 +118,14 @@ function createPhotoViewer(photos) {
     document.documentElement.classList.remove("viewing-photo");
     image.removeAttribute("src");
     pointers.clear();
-    opener.focus({ preventScroll: true });
-    window.scrollTo(scrollPosition.x, scrollPosition.y);
+    if (photoForMap) {
+      const photo = photoForMap;
+      photoForMap = null;
+      showOnMap(photo);
+    } else {
+      opener.focus({ preventScroll: true });
+      window.scrollTo(scrollPosition.x, scrollPosition.y);
+    }
   });
   new ResizeObserver(applyTransform).observe(stage);
 
