@@ -94,12 +94,7 @@ function galleryHeading(group) {
   return period;
 }
 
-function renderPhotoCatalog({ photos, series, subject }, gallery, home, placesById, showOnMap) {
-  home.replaceChildren(
-    element("p", { className: "person-name", text: subject.name }),
-    element("p", { className: "birth-date", text: archiveDateFormat.format(new Date(subject.birthDate)) }),
-  );
-
+function renderPhotoCatalog({ photos, series }, gallery, placesById, showOnMap) {
   const seriesById = new Map(series.map((group) => [group.id, group]));
   const groups = collectGalleryGroups(photos, seriesById, placesById);
   const albumPhotos = groups.flatMap((group) => group.photos);

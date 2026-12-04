@@ -26,8 +26,9 @@ def main():
     files = {Path(path) for path in SITE_FILES} | photos
 
     album = json.loads((ROOT / "content/album.json").read_text(encoding="utf-8"))
-    for entry in (album["home"]["portrait"], album["greeting"]["photo"]):
-        if src := entry.get("src"):
+    for section, key in (("home", "portrait"), ("greeting", "photo")):
+        entry = (album.get(section) or {}).get(key) or {}
+        if src := (entry.get("src") or "").strip():
             path = Path(src)
             if path not in photos and (path.parent != Path("images") or path.suffix != ".webp"):
                 parser.error(f"Укажите копию WebP из photos/full, photos/thumbnails или images: {src}")

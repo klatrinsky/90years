@@ -10,8 +10,7 @@ function photoFrame(photo, { eager = false } = {}) {
 
   if (photo.src) {
     const image = element("img");
-    image.src = photo.src;
-    image.alt = photo.alt;
+    image.alt = photo.alt || "";
     image.loading = eager ? "eager" : "lazy";
     image.decoding = "async";
     if (photo.width && photo.height) {
@@ -19,6 +18,7 @@ function photoFrame(photo, { eager = false } = {}) {
       image.height = photo.height;
     }
 
+    image.src = photo.src;
     frame.append(image);
   } else {
     frame.append(element("div", {
@@ -34,14 +34,34 @@ function photoFrame(photo, { eager = false } = {}) {
   return frame;
 }
 
-function renderAlbum({ home, greeting }, homeContent, greetingContent) {
-  const portrait = photoFrame(home.portrait, { eager: true });
+function renderAlbum({ subject, home, greeting }, homeContent, portraitContent, greetingContent) {
+  const portrait = photoFrame({
+    ...home?.portrait,
+    src: home?.portrait?.src?.trim(),
+    placeholder: home?.portrait?.placeholder?.trim() || "Место для портрета",
+  }, { eager: true });
   const familyPhoto = photoFrame(greeting.photo);
 
-  homeContent.replaceChildren(
-    element("p", { className: "prose", text: home.intro }),
-  );
-  document.querySelector("#portrait-content").replaceChildren(portrait);
+  const details = [];
+  if (subject?.name?.trim()) {
+    details.push(element("p", { className: "person-name", text: subject.name.trim() }));
+  }
+  const birthDate = subject?.birthDate?.trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(birthDate)) {
+    const date = new Date(birthDate);
+    if (Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === birthDate) {
+      const time = element("time", { text: archiveDateFormat.format(date) });
+      time.dateTime = birthDate;
+      const paragraph = element("p", { className: "birth-date" });
+      paragraph.append(time);
+      details.push(paragraph);
+    }
+  }
+  if (home?.intro?.trim()) {
+    details.push(element("p", { className: "hero-intro prose", text: home.intro.trim() }));
+  }
+  homeContent.replaceChildren(...details);
+  portraitContent.replaceChildren(portrait);
   greetingContent.replaceChildren(
     element("p", { className: "prose", text: greeting.text }),
     familyPhoto,
@@ -99,7 +119,7 @@ function updateHeaderHeight() {
 updateHeaderHeight();
 new ResizeObserver(updateHeaderHeight).observe(header);
 
-async function loadArchive(catalog, gallery, home) {
+async function loadArchive(catalog, gallery) {
   const geography = await loadContent("./content/places.json", async (places) => {
     const { renderGeography } = await import("./geography.mjs");
     return { places, renderGeography };
@@ -107,7 +127,7 @@ async function loadArchive(catalog, gallery, home) {
   const placesById = new Map(geography?.places.map((place) => [place.id, place]));
   let selectPlace;
   const showOnMap = ({ placeId, id }) => selectPlace(placeId, id);
-  const archive = renderPhotoCatalog(catalog, gallery, home, placesById, showOnMap);
+  const archive = renderPhotoCatalog(catalog, gallery, placesById, showOnMap);
   if (geography) {
     selectPlace = geography.renderGeography(geography.places, archive, document.querySelector("#geography-content"));
   }
@@ -115,9 +135,9 @@ async function loadArchive(catalog, gallery, home) {
 
 const initialHash = location.hash;
 Promise.all([
-  loadContent("./content/album.json", renderAlbum, "#home-content", "#greeting-content"),
+  loadContent("./content/album.json", renderAlbum, "#home-content", "#portrait-content", "#greeting-content"),
   loadContent("./content/biography.json", renderBiography, "#biography-content"),
-  loadContent("./content/photos.json", loadArchive, "#gallery-content", "#home-subject"),
+  loadContent("./content/photos.json", loadArchive, "#gallery-content"),
 ]).then(() => {
   // При прямом переходе материалы могут сдвинуть заголовок после открытия страницы.
   if (initialHash && location.hash === initialHash) {
