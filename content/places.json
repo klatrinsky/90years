@@ -8,7 +8,7 @@
     "latitude": 57.819,
     "longitude": 28.332,
     "confidence": "series",
-    "description": "Псков указан в сериях «Псков, 1949–1954 гг.» и «Жених и невеста, 1962 г., Псков»."
+    "description": "Псков указан в сериях «Псков, 1949–1954 гг.» и «Жених и невеста, 1962 г., Псков», а также в подписях к снимкам 2001 года."
   },
   {
     "id": "gomel",
@@ -64,5 +64,49 @@
     "longitude": 41.115,
     "confidence": "context",
     "description": "Один из двух городов в названии серии о службе в 1966–1988 годах. Подпись серии уточняет, что речь об Армавире в Краснодарском крае."
+  },
+  {
+    "id": "anapa",
+    "name": "Анапа",
+    "modernName": null,
+    "region": "Краснодарский край",
+    "country": "Россия",
+    "latitude": 44.895,
+    "longitude": 37.316,
+    "confidence": "confirmed",
+    "description": "Анапа указана в подписи к снимку 2000 года."
+  },
+  {
+    "id": "saint-petersburg",
+    "name": "Санкт-Петербург",
+    "modernName": null,
+    "region": "город Санкт-Петербург",
+    "country": "Россия",
+    "latitude": 59.939,
+    "longitude": 30.314,
+    "confidence": "confirmed",
+    "description": "Санкт-Петербург указан в подписях к снимкам 2002, 2010, 2024 и 2026 годов."
+  },
+  {
+    "id": "vyborg",
+    "name": "Выборг",
+    "modernName": null,
+    "region": "Ленинградская область",
+    "country": "Россия",
+    "latitude": 60.708,
+    "longitude": 28.753,
+    "confidence": "confirmed",
+    "description": "Выборг указан в подписи к снимку «Встреча с другом» 2003 года."
+  },
+  {
+    "id": "moscow",
+    "name": "Москва",
+    "modernName": null,
+    "region": "город Москва",
+    "country": "Россия",
+    "latitude": 55.752,
+    "longitude": 37.618,
+    "confidence": "confirmed",
+    "description": "Москва указана в подписях к снимкам о свадьбе 2016 года и правнуке Степане 2022 года."
   }
 ]

@@ -16,9 +16,12 @@ function overlaps(a, b) {
 
 export function placeLabels(markers, unitsPerPixel, { x: left, y: top, width, height }) {
   const px = (value) => value * unitsPerPixel;
-  const fontSize = parseFloat(getComputedStyle(document.documentElement).fontSize);
+  const rootFontSize = parseFloat(getComputedStyle(document.documentElement).fontSize);
+  // На узком экране уменьшаем кегль, чтобы все подписи помещались без длинных выносок.
+  const fontSize = Math.min(rootFontSize,
+    unitsPerPixel > 3.7 ? 14 : unitsPerPixel > 2 ? 15 : rootFontSize);
   const radius = px(4);
-  const padding = px(3);
+  const padding = px(2.5);
   const occupied = markers.map(({ x, y }) => ({
     x: x - radius - padding,
     y: y - radius - padding,
@@ -27,13 +30,16 @@ export function placeLabels(markers, unitsPerPixel, { x: left, y: top, width, he
   }));
   const missing = [];
 
-  for (const { name, x, y, dot, label, leader, hit } of markers) {
+  // Сначала размещаем северные подписи: у верхнего края меньше свободного места.
+  const placementOrder = [...markers].sort((a, b) => a.y - b.y);
+  for (const { name, x, y, dot, label, leader, hit } of placementOrder) {
     setAttributes(dot, { r: radius, "stroke-width": px(1.15) });
     label.removeAttribute("visibility");
     setAttributes(label, { x: 0, y: 0, "font-size": px(fontSize), "stroke-width": px(2.5) });
     const text = label.getBBox();
     const gap = px(13);
-    const offsets = [0, -text.height, text.height, -2 * text.height, 2 * text.height];
+    const offsets = [0, -text.height, text.height, -2 * text.height, 2 * text.height,
+      -3 * text.height, 3 * text.height];
     const positions = offsets.flatMap((dy) => [1, -1].map((side) => ({
       x: (side === 1 ? x + gap : x - gap - text.width) - padding,
       y: y + dy - text.height / 2 - padding,

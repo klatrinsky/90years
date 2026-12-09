@@ -10,6 +10,8 @@ const cone = Math.log(Math.cos(standardSouth) / Math.cos(standardNorth))
 const factor = Math.cos(standardSouth) * tangent(standardSouth) ** cone / cone;
 const radius = (latitude) => factor / tangent(latitude) ** cone;
 const originRadius = radius(originLatitude);
+// Начало координат сдвинуто вниз, чтобы в рамку вошли Выборг и Санкт-Петербург.
+const originY = 417;
 
 export const mapFrame = Object.freeze({ width: 1080, height: 800 });
 
@@ -20,6 +22,6 @@ export function project(longitude, latitude) {
   const scale = 6371 * 0.32;
   return [
     mapFrame.width / 2 + scale * distance * Math.sin(angle),
-    367 + scale * (distance * Math.cos(angle) - originRadius),
+    originY + scale * (distance * Math.cos(angle) - originRadius),
   ];
 }

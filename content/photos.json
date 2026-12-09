@@ -176,7 +176,7 @@
         1937,
         1937
       ],
-      "caption": "Михаил Алексеевич, отец",
+      "caption": "Михаил Александрович, отец, 1937",
       "people": [
         "Михаил Алексеевич"
       ],
@@ -194,7 +194,7 @@
         1937,
         1937
       ],
-      "caption": "Евдокия Матвеевна, мать",
+      "caption": "Евдокия Матвеевна, мать, 1937",
       "people": [
         "Евдокия Матвеевна"
       ],
@@ -212,7 +212,8 @@
         1938,
         1938
       ],
-      "placeId": null
+      "placeId": null,
+      "caption": "Бабушка с внуком и родственниками, 1938"
     },
     {
       "id": "1944.1",
@@ -224,7 +225,8 @@
       "series": "childhood",
       "inscription": "Дорогому папочке от Вени, 10 декабря 1944 г.",
       "inscriptionDate": "1944-12-10",
-      "placeId": null
+      "placeId": null,
+      "caption": "«Дорогому папочке от Вени, 10 декабря 1944», 1944"
     },
     {
       "id": "1946-1949.1",
@@ -256,7 +258,8 @@
       ],
       "approximate": true,
       "seriesUnconfirmed": true,
-      "placeId": null
+      "placeId": null,
+      "caption": "1946–1949 (примерно)"
     },
     {
       "id": "1946.1",
@@ -272,7 +275,8 @@
       ],
       "approximate": true,
       "seriesUnconfirmed": true,
-      "placeId": null
+      "placeId": null,
+      "caption": "1946"
     },
     {
       "id": "1949-1954.1",
@@ -284,7 +288,8 @@
       "series": "pskov",
       "inscription": "Я и Дозор",
       "notes": "Собаку звали Дозор",
-      "placeId": "pskov"
+      "placeId": "pskov",
+      "caption": "«Я и Дозор», Псков 1949–1954"
     },
     {
       "id": "1949-1954.2",
@@ -295,7 +300,8 @@
       "height": 1070,
       "series": "pskov",
       "inscription": "Семья",
-      "placeId": "pskov"
+      "placeId": "pskov",
+      "caption": "«Семья», Псков 1949–1954"
     },
     {
       "id": "1949-1954.3",
@@ -306,7 +312,8 @@
       "height": 1077,
       "series": "pskov",
       "inscription": "Я с Читой",
-      "placeId": "pskov"
+      "placeId": "pskov",
+      "caption": "«Я с Читой», Псков 1949–1954"
     },
     {
       "id": "1949-1954.4",
@@ -317,7 +324,8 @@
       "height": 1061,
       "series": "pskov",
       "inscription": "С Мамой",
-      "placeId": "pskov"
+      "placeId": "pskov",
+      "caption": "«Мой класс», Псков 1949–1954"
     },
     {
       "id": "1949-1954.5",
@@ -328,7 +336,8 @@
       "height": 1575,
       "series": "pskov",
       "inscription": "Мой класс",
-      "placeId": "pskov"
+      "placeId": "pskov",
+      "caption": "«С мамой», Псков 1949–1954"
     },
     {
       "id": "1954-1957.1",
@@ -348,7 +357,8 @@
       "width": 1048,
       "height": 1501,
       "series": "cadet",
-      "placeId": null
+      "placeId": null,
+      "caption": "Курсант Гомельского радиотехнического училища войск ВНОС ПВО СССР, 1954–1957"
     },
     {
       "id": "1954-1957.3",
@@ -374,7 +384,8 @@
       ],
       "approximate": true,
       "seriesUnconfirmed": true,
-      "placeId": null
+      "placeId": null,
+      "caption": "1954–1957 (примерно)"
     },
     {
       "id": "1957-1960.1",
@@ -385,7 +396,8 @@
       "height": 1008,
       "series": "first-service",
       "inscription": "мой боевой расчет. Специалисты 1 класса за 1-й год службы",
-      "placeId": null
+      "placeId": null,
+      "caption": "«Мой боевой расчет. Специалисты 1 класса за 1-й год службы», 1957–1960"
     },
     {
       "id": "1957-1960.2",
@@ -396,7 +408,8 @@
       "height": 1000,
       "series": "first-service",
       "inscription": "я и брат",
-      "placeId": null
+      "placeId": null,
+      "caption": "«Я и брат», 1957–1960"
     },
     {
       "id": "1957-1960.3.var2",
@@ -406,7 +419,8 @@
       "width": 1514,
       "height": 1039,
       "series": "first-service",
-      "placeId": null
+      "placeId": null,
+      "caption": "Начало службы, 1957–1960"
     },
     {
       "id": "1957-1960.4",
@@ -417,7 +431,8 @@
       "height": 1059,
       "series": "first-service",
       "inscription": "я и сослуживцы",
-      "placeId": null
+      "placeId": null,
+      "caption": "«Я и сослуживцы», 1957–1960"
     },
     {
       "id": "1960-1965.1",
@@ -427,7 +442,8 @@
       "width": 1493,
       "height": 1054,
       "series": "kvirtu",
-      "placeId": "kyiv"
+      "placeId": "kyiv",
+      "caption": "КВИРТУ, Киев 1960–1965"
     },
     {
       "id": "1960-1965.2",
@@ -447,7 +463,8 @@
       "width": 1562,
       "height": 1007,
       "series": "kvirtu",
-      "placeId": "kyiv"
+      "placeId": "kyiv",
+      "caption": "КВИРТУ, Киев 1960–1965"
     },
     {
       "id": "1960-1965.4",
@@ -457,7 +474,8 @@
       "width": 1532,
       "height": 1027,
       "series": "kvirtu",
-      "placeId": "kyiv"
+      "placeId": "kyiv",
+      "caption": "КВИРТУ, Киев 1960–1965"
     },
     {
       "id": "1960-1965.5",
@@ -467,7 +485,8 @@
       "width": 1515,
       "height": 1038,
       "series": "kvirtu",
-      "placeId": "kyiv"
+      "placeId": "kyiv",
+      "caption": "КВИРТУ, Киев 1960–1965"
     },
     {
       "id": "1960-1965.6",
@@ -477,7 +496,8 @@
       "width": 1421,
       "height": 1107,
       "series": "kvirtu",
-      "placeId": "kyiv"
+      "placeId": "kyiv",
+      "caption": "КВИРТУ, Киев 1960–1965"
     },
     {
       "id": "1961.1",
@@ -487,7 +507,8 @@
       "width": 1053,
       "height": 1493,
       "series": "hunt",
-      "placeId": "yamm"
+      "placeId": "yamm",
+      "caption": "На охоту с лесником, п. Ямм, Гдовский район, Псковская область, 1961"
     },
     {
       "id": "1961.2",
@@ -497,7 +518,8 @@
       "width": 1484,
       "height": 1060,
       "series": "hunt",
-      "placeId": "yamm"
+      "placeId": "yamm",
+      "caption": "На охоту с лесником, п. Ямм, Гдовский район, Псковская область, 1961"
     },
     {
       "id": "1962.1",
@@ -507,7 +529,8 @@
       "width": 1488,
       "height": 1057,
       "series": "wedding",
-      "placeId": "pskov"
+      "placeId": "pskov",
+      "caption": "Жених и невеста, Псков 1962"
     },
     {
       "id": "1962.2",
@@ -537,7 +560,8 @@
       "width": 1037,
       "height": 1516,
       "series": "wedding",
-      "placeId": "pskov"
+      "placeId": "pskov",
+      "caption": "Жених и невеста, Псков 1962"
     },
     {
       "id": "1963.1",
@@ -547,7 +571,8 @@
       "width": 1613,
       "height": 975,
       "series": "daughter",
-      "placeId": "kyiv"
+      "placeId": "kyiv",
+      "caption": "Родилась дочь, Киев 1963"
     },
     {
       "id": "1963.2",
@@ -567,7 +592,8 @@
       "width": 1122,
       "height": 1402,
       "series": "service",
-      "placeId": null
+      "placeId": null,
+      "caption": "Служба в Красноводске и Армавире, 1966–1988"
     },
     {
       "id": "1966-1988.2",
@@ -577,7 +603,8 @@
       "width": 1122,
       "height": 1402,
       "series": "service",
-      "placeId": null
+      "placeId": null,
+      "caption": "Служба в Красноводске и Армавире, 1966–1988"
     },
     {
       "id": "1966-1988.3",
@@ -587,7 +614,8 @@
       "width": 1122,
       "height": 1402,
       "series": "service",
-      "placeId": null
+      "placeId": null,
+      "caption": "Служба в Красноводске и Армавире, 1966–1988"
     },
     {
       "id": "1966-1988.4",
@@ -617,7 +645,8 @@
       "width": 1086,
       "height": 1448,
       "series": "dissertation",
-      "placeId": null
+      "placeId": null,
+      "caption": "Работа над диссертацией, 1972"
     },
     {
       "id": "1972.3",
@@ -627,7 +656,8 @@
       "width": 1086,
       "height": 1448,
       "series": "dissertation",
-      "placeId": null
+      "placeId": null,
+      "caption": "Работа над диссертацией, 1972"
     },
     {
       "id": "1988.1",
@@ -647,7 +677,8 @@
       "width": 1448,
       "height": 1086,
       "series": "grandson",
-      "placeId": null
+      "placeId": "saint-petersburg",
+      "caption": "Санкт-Петербург 2010"
     },
     {
       "id": "1988.3",
@@ -657,7 +688,8 @@
       "width": 1448,
       "height": 1086,
       "series": "grandson",
-      "placeId": null
+      "placeId": null,
+      "caption": "С внуком Егором, 1988"
     },
     {
       "id": "1988.4",
@@ -667,7 +699,8 @@
       "width": 1448,
       "height": 1086,
       "series": "grandson",
-      "placeId": null
+      "placeId": "saint-petersburg",
+      "caption": "Санкт-Петербург 2002"
     },
     {
       "id": "1988.5",
@@ -687,7 +720,8 @@
       "width": 2280,
       "height": 3470,
       "series": "later",
-      "placeId": null
+      "placeId": "anapa",
+      "caption": "Анапа 2000"
     },
     {
       "id": "N16.2",
@@ -697,7 +731,8 @@
       "width": 3488,
       "height": 2320,
       "series": "later",
-      "placeId": null
+      "placeId": "vyborg",
+      "caption": "Встреча с другом, Выборг 2003"
     },
     {
       "id": "N16.3",
@@ -707,7 +742,8 @@
       "width": 2295,
       "height": 3485,
       "series": "later",
-      "placeId": null
+      "placeId": "pskov",
+      "caption": "Псков 2001"
     },
     {
       "id": "N16.4",
@@ -717,7 +753,8 @@
       "width": 3369,
       "height": 2366,
       "series": "later",
-      "placeId": null
+      "placeId": "saint-petersburg",
+      "caption": "Санкт-Петербург 2010"
     },
     {
       "id": "N16.5",
@@ -727,7 +764,8 @@
       "width": 2040,
       "height": 2910,
       "series": "later",
-      "placeId": null
+      "placeId": "pskov",
+      "caption": "Псков 2001"
     },
     {
       "id": "2016",
@@ -742,7 +780,8 @@
         2016,
         2016
       ],
-      "placeId": null
+      "placeId": "moscow",
+      "caption": "Свадьба Егора и Ирины, Москва 2016"
     },
     {
       "id": "2019",
@@ -758,7 +797,8 @@
         2019
       ],
       "date": "2019-11-11",
-      "placeId": null
+      "placeId": null,
+      "caption": "1.11.2019"
     },
     {
       "id": "2022",
@@ -774,7 +814,8 @@
         2022
       ],
       "date": "2022-03-29",
-      "placeId": null
+      "placeId": "moscow",
+      "caption": "Правнук Степан, Москва 2022"
     },
     {
       "id": "2025",
@@ -790,7 +831,8 @@
         2024
       ],
       "date": "2024-11-12",
-      "placeId": null
+      "placeId": "saint-petersburg",
+      "caption": "87-летие Аллы, Санкт-Петербург 2024"
     },
     {
       "id": "2026.1",
@@ -805,7 +847,8 @@
         2026,
         2026
       ],
-      "placeId": null
+      "placeId": "saint-petersburg",
+      "caption": "С внуком на хоккее, Санкт-Петербург 2026"
     },
     {
       "id": "2026.2",
@@ -820,7 +863,8 @@
         2026,
         2026
       ],
-      "placeId": null
+      "placeId": "saint-petersburg",
+      "caption": "С внуком на хоккее, Санкт-Петербург 2026"
     }
   ],
   "notes": [
