@@ -107,7 +107,7 @@ python3 -m http.server 8766 --bind 127.0.0.1
 
 ### Публикация и конфиденциальность
 
-В настройках GitHub Pages выберите **GitHub Actions** как источник публикации. Запускайте сценарий **Публикация семейного альбома** вручную из вкладки **Actions** для нужной ветки. Он передаёт GitHub Pages отдельный артефакт с файлами сайта, каталогом и подготовленными WebP. [Документация GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+В настройках GitHub Pages выберите **GitHub Actions** как источник публикации. При каждом `push` в ветку `main`, в том числе при слиянии pull request, автоматически запускается сценарий **Публикация семейного альбома**. Его также можно запустить вручную из вкладки **Actions**. Сценарий передаёт GitHub Pages отдельный артефакт с файлами сайта, каталогом и подготовленными WebP. [Документация GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 
 Перед публикацией проверяйте, какие сведения о людях и местах будут доступны в каталоге и XMP полноэкранных копий. Скрипт исключает из опубликованных копий EXIF и служебные метаданные источника.
 
