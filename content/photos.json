@@ -140,10 +140,10 @@
       "id": "later",
       "title": "Жизнь продолжается",
       "years": [
-        2003,
-        2003
+        2000,
+        2010
       ],
-      "approximate": true,
+      "approximate": false,
       "location": null,
       "provisional": false
     }
@@ -162,7 +162,8 @@
         1937
       ],
       "title": "Карапуз",
-      "placeId": null
+      "placeId": null,
+      "caption": "1937"
     },
     {
       "id": "1937.2",
@@ -507,8 +508,7 @@
       "width": 1053,
       "height": 1493,
       "series": "hunt",
-      "placeId": "yamm",
-      "caption": "На охоту с лесником, п. Ямм, Гдовский район, Псковская область, 1961"
+      "placeId": "yamm"
     },
     {
       "id": "1961.2",
@@ -519,7 +519,7 @@
       "height": 1060,
       "series": "hunt",
       "placeId": "yamm",
-      "caption": "На охоту с лесником, п. Ямм, Гдовский район, Псковская область, 1961"
+      "caption": "На охоту с лесником, п. Ямм, Гдовский район, Псковская область 1961"
     },
     {
       "id": "1962.1",
@@ -676,9 +676,13 @@
       "thumbnail": "./photos/thumbnails/1988.2.webp",
       "width": 1448,
       "height": 1086,
-      "series": "grandson",
+      "series": "later",
       "placeId": "saint-petersburg",
-      "caption": "Санкт-Петербург 2010"
+      "caption": "Санкт-Петербург 2010",
+      "years": [
+        2010,
+        2010
+      ]
     },
     {
       "id": "1988.3",
@@ -698,9 +702,13 @@
       "thumbnail": "./photos/thumbnails/1988.4.webp",
       "width": 1448,
       "height": 1086,
-      "series": "grandson",
+      "series": "later",
       "placeId": "saint-petersburg",
-      "caption": "Санкт-Петербург 2002"
+      "caption": "Санкт-Петербург 2002",
+      "years": [
+        2002,
+        2002
+      ]
     },
     {
       "id": "1988.5",
@@ -721,7 +729,11 @@
       "height": 3470,
       "series": "later",
       "placeId": "anapa",
-      "caption": "Анапа 2000"
+      "caption": "Анапа 2000",
+      "years": [
+        2000,
+        2000
+      ]
     },
     {
       "id": "N16.2",
@@ -732,7 +744,11 @@
       "height": 2320,
       "series": "later",
       "placeId": "vyborg",
-      "caption": "Встреча с другом, Выборг 2003"
+      "caption": "Встреча с другом, Выборг 2003",
+      "years": [
+        2003,
+        2003
+      ]
     },
     {
       "id": "N16.3",
@@ -743,7 +759,11 @@
       "height": 3485,
       "series": "later",
       "placeId": "pskov",
-      "caption": "Псков 2001"
+      "caption": "Псков 2001",
+      "years": [
+        2001,
+        2001
+      ]
     },
     {
       "id": "N16.4",
@@ -754,7 +774,11 @@
       "height": 2366,
       "series": "later",
       "placeId": "saint-petersburg",
-      "caption": "Санкт-Петербург 2010"
+      "caption": "Санкт-Петербург 2010",
+      "years": [
+        2010,
+        2010
+      ]
     },
     {
       "id": "N16.5",
@@ -765,7 +789,11 @@
       "height": 2910,
       "series": "later",
       "placeId": "pskov",
-      "caption": "Псков 2001"
+      "caption": "Псков 2001",
+      "years": [
+        2001,
+        2001
+      ]
     },
     {
       "id": "2016",
@@ -798,7 +826,7 @@
       ],
       "date": "2019-11-11",
       "placeId": null,
-      "caption": "1.11.2019"
+      "caption": "11.11.2019"
     },
     {
       "id": "2022",
